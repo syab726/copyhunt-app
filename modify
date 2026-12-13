@@ -1,0 +1,12 @@
+Failed to excute script 'desktop laucher' due to unhandled exception : no module nameed httpx
+
+Traceback (most recent call last):
+  File "desktop_launcher.py", line 190, in <module>
+  File "desktop_launcher.py", line 127, in main
+  File "pyimod02_importers.py", line 457, in exec_module
+  File "backend\server.py", line 30, in <module>
+  File "pyimod02_importers.py", line 457, in exec_module
+  File "backend\discovery\engines.py", line 8, in <module>
+  File "pyimod02_importers.py", line 457, in exec_module
+  File "backend\discovery\youtube_client.py", line 10, in <module>
+ModuleNotFoundError: No module named 'httpx'
