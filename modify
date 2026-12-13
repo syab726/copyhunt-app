@@ -1,12 +1,11 @@
-Failed to excute script 'desktop laucher' due to unhandled exception : no module nameed httpx
+
+The above exception was the direct cause of the following exception:
 
 Traceback (most recent call last):
   File "desktop_launcher.py", line 190, in <module>
-  File "desktop_launcher.py", line 127, in main
-  File "pyimod02_importers.py", line 457, in exec_module
-  File "backend\server.py", line 30, in <module>
-  File "pyimod02_importers.py", line 457, in exec_module
-  File "backend\discovery\engines.py", line 8, in <module>
-  File "pyimod02_importers.py", line 457, in exec_module
-  File "backend\discovery\youtube_client.py", line 10, in <module>
-ModuleNotFoundError: No module named 'httpx'
+  File "desktop_launcher.py", line 130, in main
+  File "uvicorn\config.py", line 304, in __init__
+  File "uvicorn\config.py", line 399, in configure_logging
+  File "logging\config.py", line 942, in dictConfig
+  File "logging\config.py", line 590, in configure
+ValueError: Unable to configure formatter 'default'
