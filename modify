@@ -1,11 +1,7 @@
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "desktop_launcher.py", line 190, in <module>
-  File "desktop_launcher.py", line 130, in main
-  File "uvicorn\config.py", line 304, in __init__
-  File "uvicorn\config.py", line 399, in configure_logging
-  File "logging\config.py", line 942, in dictConfig
-  File "logging\config.py", line 590, in configure
-ValueError: Unable to configure formatter 'default'
+ERROR: Package 'creatorguard-core' requires a different Python: 3.10.11 not in '>=3.11'
+python.exe : WARNING: Skipping opencv-python as it is not installed.
+위치 C:\Users\nyc85\creatorguard\scripts\win_build_and_run.ps1:22 문자:1
++ & $Py -m pip uninstall -y opencv-python 2>$null | Out-Null
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: Skippi... not installed.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
