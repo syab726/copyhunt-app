@@ -1,4 +1,293 @@
-PS C:\Users\nyc85\creatorguard> .\.venv\Scripts\python.exe -c "import sqlite3, os; c=sqlite3.connect(os.path.expandvars(r'%APPDATA%\CopyHunt\copyhunt.db')); print('channels:', c.execute('SELECT id, display_name, youtube_channel_id FROM channels').fetchall()); print('catalog:', c.execute('SELECT channel_id, COUNT(*) FROM channel_catalog_videos GROUP BY channel_id').fetchall()); print('originals:', c.execute('SELECT id, channel_id, analysis_status, title[:25] FROM originals ORDER BY id DESC LIMIT 10').fetchall())"
-channels: [(1, '너덜트', '@NERDULT'), (3, '슈카월드 (슈카)', '@syukaworld'), (4, '육식맨 YOOXICMAN (육식)', '@YOOXICMAN'), (5, '곽튜브', '@JBKWAK'), (6, '미미미누', '@mimiminu_official'), (7, '짠한형', '@zzanbro')]
-catalog: [(1, 232), (3, 2368), (4, 339), (5, 414), (6, 1225)]
-originals: [(14, 1, 'COMPLETED', '현재 상담원 연결이 어려우니 잠시 후 다시 전화해 주시기 바랍니다'), (13, 1, 'COMPLETED', '응 너 127년 꼬우면 항소해'), (12, 1, 'COMPLETED', '딸이 수상한 남자를 데려왔다'), (11, 1, 'COMPLETED', '친구가 차여서 돌아왔다'), (10, 1, 'COMPLETED', '여자는 깔끔한 남자를 좋아해'), (9, 1, 'COMPLETED', '신분증 보여주세요'), (8, 1, 'COMPLETED', '로또 1등 되면 1억씩 줄게 ㄹㅇ'), (7, 1, 'COMPLETED', '노력할 수 있는 것도 재능이야'), (6, 1, 'ANALYZING', '우리 친구 맞지?'), (5, 1, 'COMPLETED', '아니 살인마 쓰러졌는데 왜 안 죽임?')]
+=== [5/5] CopyHunt Windows 앱 빌드 ===
+[build] $ C:\Program Files\nodejs\npm.cmd run build
+
+> creatorguard-desktop@2.2.99 build
+> tsc && vite build
+
+vite v6.4.6 building for production...
+✓ 36 modules transformed.
+dist/index.html                   0.45 kB │ gzip:   0.34 kB
+dist/assets/index-CNEd9Bev.css   14.66 kB │ gzip:   3.58 kB
+dist/assets/index-CeKccWcs.js   462.16 kB │ gzip: 130.49 kB
+✓ built in 5.72s
+[build] $ C:\Users\nyc85\creatorguard\.venv\Scripts\python.exe -m PyInstaller --noconfirm --clean --windowed --name CopyHunt --distpath C:\Users\nyc85\creatorguard\dist --workpath C:\Users\nyc85\creatorguard\build\pyinstaller --specpath C:\Users\nyc85\creatorguard\build\pyinstaller --add-data C:\Users\nyc85\creatorguard\apps\desktop\dist;frontend_dist --collect-data imageio_ffmpeg --collect-all yt_dlp --collect-submodules backend --collect-data backend --collect-submodules uvicorn --collect-submodules fastapi --collect-submodules reportlab --collect-data rapidocr_onnxruntime --hidden-import rapidocr_onnxruntime --hidden-import psutil --hidden-import httpx --hidden-import onnxruntime --collect-all webview --collect-all pythonnet --collect-all clr_loader --hidden-import clr --hidden-import bottle --hidden-import proxy_tools --hidden-import webview.platforms.winforms --hidden-import webview.platforms.edgechromium --add-data C:\Users\nyc85\creatorguard\data\models\dinov2;models/dinov2 --add-data C:\Users\nyc85\creatorguard\data\models\ocr;models/ocr --add-data C:\Users\nyc85\creatorguard\data\models\vocal;models/vocal --icon C:\Users\nyc85\creatorguard\apps\desktop\assets\CopyHunt.ico C:\Users\nyc85\creatorguard\backend\desktop_launcher.py
+496 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.11
+497 INFO: Python: 3.12.10
+611 INFO: Platform: Windows-11-10.0.22631-SP0
+612 INFO: Python environment: C:\Users\nyc85\creatorguard\.venv
+630 INFO: wrote C:\Users\nyc85\creatorguard\build\pyinstaller\CopyHunt.spec
+637 INFO: Removing temporary files and cleaning cache in C:\Users\nyc85\AppData\Local\pyinstaller
+493 WARNING: Failed to collect submodules for 'webview.platforms.android' because importing 'webview.platforms.android' raised: ModuleNotFoundError: No module named 'android'
+19255 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\nyc85\\creatorguard',
+ 'C:\\Users\\nyc85\\AppData\\Local\\Programs\\Python\\Python312\\python312.zip',
+ 'C:\\Users\\nyc85\\AppData\\Local\\Programs\\Python\\Python312\\DLLs',
+ 'C:\\Users\\nyc85\\AppData\\Local\\Programs\\Python\\Python312\\Lib',
+ 'C:\\Users\\nyc85\\AppData\\Local\\Programs\\Python\\Python312',
+ 'C:\\Users\\nyc85\\creatorguard\\.venv',
+ 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages',
+ 'C:\\Users\\nyc85\\creatorguard']
+20447 INFO: Appending 'binaries' from .spec
+20450 INFO: Appending 'datas' from .spec
+20742 INFO: checking Analysis
+20742 INFO: Building Analysis because Analysis-00.toc is non existent
+20743 INFO: Looking for Python shared library...
+20747 INFO: Using Python shared library: C:\Users\nyc85\AppData\Local\Programs\Python\Python312\python312.dll
+20747 INFO: Running Analysis Analysis-00.toc
+20747 INFO: Target bytecode optimization level: 0
+20747 INFO: Initializing module dependency graph...
+20753 INFO: Initializing module graph hook caches...
+20889 INFO: Analyzing modules for base_library.zip ...
+23662 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+24525 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+27332 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+30067 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+31325 INFO: Caching module dependency graph...
+31425 INFO: Analyzing C:\Users\nyc85\creatorguard\backend\desktop_launcher.py
+32124 INFO: Processing standard module hook 'hook-uvicorn.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+33333 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+33510 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+34051 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+36246 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+36792 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+36805 INFO: SetuptoolsInfo: initializing cached setuptools info...
+39024 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+39405 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+39994 INFO: Processing standard module hook 'hook-websockets.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+41993 INFO: Processing standard module hook 'hook-anyio.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+44238 INFO: Processing standard module hook 'hook-certifi.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+44291 INFO: Processing standard module hook 'hook-imageio_ffmpeg.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+44387 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+44604 INFO: Processing standard module hook 'hook-yt_dlp.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\yt_dlp\\__pyinstaller'
+Adding imports: ['yt_dlp.compat._legacy', 'yt_dlp.compat._deprecated', 'yt_dlp.utils._legacy', 'yt_dlp.utils._deprecated', 'Cryptodome', 'websockets', 'websockets.__main__', 'websockets.asyncio', 'websockets.asyncio.client', 'websockets.asyncio.connection', 'websockets.asyncio.messages', 'websockets.asyncio.router', 'websockets.asyncio.server', 'websockets.auth', 'websockets.cli', 'websockets.client', 'websockets.connection', 'websockets.datastructures', 'websockets.exceptions', 'websockets.extensions', 'websockets.extensions.base', 'websockets.extensions.permessage_deflate', 'websockets.frames', 'websockets.headers', 'websockets.http11', 'websockets.imports', 'websockets.legacy', 'websockets.legacy.auth', 'websockets.legacy.client', 'websockets.legacy.exceptions', 'websockets.legacy.framing', 'websockets.legacy.handshake', 'websockets.legacy.http', 'websockets.legacy.protocol', 'websockets.legacy.server', 'websockets.protocol', 'websockets.proxy', 'websockets.server', 'websockets.speedups', 'websockets.streams', 'websockets.sync', 'websockets.sync.client', 'websockets.sync.connection', 'websockets.sync.messages', 'websockets.sync.router', 'websockets.sync.server', 'websockets.sync.utils', 'websockets.trio', 'websockets.trio.client', 'websockets.trio.connection', 'websockets.trio.messages', 'websockets.trio.router', 'websockets.trio.server', 'websockets.trio.utils', 'websockets.typing', 'websockets.uri', 'websockets.utils', 'websockets.version', 'mutagen', 'brotli', 'certifi', 'secretstorage', 'curl_cffi']
+45447 WARNING: collect_data_files - skipping data collection for module 'curl_cffi' as it is not a package.
+45448 WARNING: collect_data_files - skipping data collection for module 'yt_dlp_ejs' as it is not a package.
+46141 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+46864 INFO: Processing standard module hook 'hook-sqlite3.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+73825 INFO: Processing standard module hook 'hook-pydantic.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+76678 INFO: Processing standard module hook 'hook-zoneinfo.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+80037 INFO: Processing standard module hook 'hook-opentelemetry.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+81737 INFO: Processing standard module hook 'hook-numpy.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+87716 INFO: Processing standard module hook 'hook-psutil.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+88640 INFO: Processing standard module hook 'hook-charset_normalizer.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+89480 INFO: Processing standard module hook 'hook-PIL.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+89788 INFO: Processing standard module hook 'hook-PIL.Image.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+91052 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+91632 INFO: Processing standard module hook 'hook-onnxruntime.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+91909 INFO: Processing pre-safe-import-module hook 'hook-tensorflow.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\pre_safe_import_module'
+93515 INFO: Processing pre-safe-import-module hook 'hook-backports.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+93521 INFO: Setuptools: 'backports' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.backports'!
+93541 INFO: Processing standard module hook 'hook-setuptools.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+93592 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+93670 INFO: Processing pre-safe-import-module hook 'hook-jaraco.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+93676 INFO: Setuptools: 'jaraco' appears to be a partial setuptools-vendored copy - extending search paths to ['C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\jaraco', 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\setuptools\\_vendor\\jaraco']!
+93682 INFO: Processing pre-safe-import-module hook 'hook-jaraco.functools.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+93709 INFO: Processing pre-safe-import-module hook 'hook-more_itertools.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+94118 INFO: Processing standard module hook 'hook-_osx_support.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+94208 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+95260 INFO: Processing pre-safe-import-module hook 'hook-jaraco.text.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+95267 INFO: Setuptools: 'jaraco.text' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco.text'!
+95311 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+95320 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+95325 INFO: Processing pre-safe-import-module hook 'hook-jaraco.context.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+96669 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+96675 INFO: Setuptools: 'tomli' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.tomli'!
+98478 INFO: Processing pre-safe-import-module hook 'hook-wheel.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+98481 INFO: Setuptools: 'wheel' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.wheel'!
+105061 INFO: Processing standard module hook 'hook-fsspec.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+107703 INFO: Processing standard module hook 'hook-shapely.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+109799 INFO: Processing standard module hook 'hook-keyring.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+111134 INFO: Processing pre-safe-import-module hook 'hook-importlib_metadata.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+111138 INFO: Setuptools: 'importlib_metadata' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.importlib_metadata'!
+111214 INFO: Processing standard module hook 'hook-setuptools._vendor.importlib_metadata.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+111316 INFO: Processing pre-safe-import-module hook 'hook-zipp.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+111320 INFO: Setuptools: 'zipp' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.zipp'!
+111447 INFO: Processing standard module hook 'hook-cryptography.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+114617 INFO: hook-cryptography: cryptography does not seem to be using dynamically linked OpenSSL.
+116692 INFO: Processing standard module hook 'hook-reportlab.lib.utils.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+117020 INFO: Processing standard module hook 'hook-reportlab.pdfbase._fontdata.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+121842 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+122329 INFO: Processing standard module hook 'hook-webview.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\webview\\__pyinstaller'
+123469 INFO: Processing pre-safe-import-module hook 'hook-gi.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+123751 INFO: Processing standard module hook 'hook-clr.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\pythonnet\\_pyinstaller'
+123822 INFO: Processing standard module hook 'hook-clr_loader.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+124132 INFO: Processing standard module hook 'hook-pycparser.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+125993 INFO: Analyzing hidden import 'backend.desktop_launcher'
+126050 INFO: Analyzing hidden import 'uvicorn.__main__'
+126058 INFO: Analyzing hidden import 'uvicorn.lifespan'
+126062 INFO: Analyzing hidden import 'uvicorn.lifespan.off'
+126069 INFO: Analyzing hidden import 'uvicorn.lifespan.on'
+126091 INFO: Analyzing hidden import 'uvicorn.loops'
+126093 INFO: Analyzing hidden import 'uvicorn.loops.asyncio'
+126103 INFO: Analyzing hidden import 'uvicorn.loops.auto'
+126123 INFO: Analyzing hidden import 'uvicorn.protocols.http.auto'
+126130 INFO: Analyzing hidden import 'uvicorn.protocols.websockets.auto'
+126139 INFO: Analyzing hidden import 'uvicorn.workers'
+126155 INFO: Analyzing hidden import 'fastapi.__main__'
+126170 INFO: Analyzing hidden import 'fastapi.middleware.gzip'
+126202 INFO: Analyzing hidden import 'fastapi.middleware.httpsredirect'
+126220 INFO: Analyzing hidden import 'fastapi.middleware.trustedhost'
+126238 INFO: Analyzing hidden import 'fastapi.middleware.wsgi'
+126274 INFO: Analyzing hidden import 'fastapi.templating'
+126302 INFO: Analyzing hidden import 'fastapi.testclient'
+126378 INFO: Analyzing hidden import 'reportlab.graphics.barcode'
+126804 INFO: Analyzing hidden import 'reportlab.graphics.barcode.code128'
+126859 INFO: Analyzing hidden import 'reportlab.graphics.barcode.code39'
+126887 INFO: Analyzing hidden import 'reportlab.graphics.barcode.code93'
+126921 INFO: Analyzing hidden import 'reportlab.graphics.barcode.ecc200datamatrix'
+126979 INFO: Analyzing hidden import 'reportlab.graphics.barcode.fourstate'
+126993 INFO: Analyzing hidden import 'reportlab.graphics.barcode.lto'
+127025 INFO: Analyzing hidden import 'reportlab.graphics.barcode.test'
+127166 INFO: Analyzing hidden import 'reportlab.graphics.charts.axes'
+127519 INFO: Analyzing hidden import 'reportlab.graphics.charts.barcharts'
+127690 INFO: Analyzing hidden import 'reportlab.graphics.charts.dotbox'
+127884 INFO: Analyzing hidden import 'reportlab.graphics.charts.doughnut'
+127928 INFO: Analyzing hidden import 'reportlab.graphics.charts.markers'
+127942 INFO: Analyzing hidden import 'reportlab.graphics.charts.slidebox'
+127966 INFO: Analyzing hidden import 'reportlab.graphics.charts.spider'
+128014 INFO: Analyzing hidden import 'reportlab.graphics.samples'
+128024 INFO: Analyzing hidden import 'reportlab.graphics.samples.bubble'
+128047 INFO: Analyzing hidden import 'reportlab.graphics.samples.clustered_bar'
+128066 INFO: Analyzing hidden import 'reportlab.graphics.samples.clustered_column'
+128082 INFO: Analyzing hidden import 'reportlab.graphics.samples.exploded_pie'
+128098 INFO: Analyzing hidden import 'reportlab.graphics.samples.filled_radar'
+128114 INFO: Analyzing hidden import 'reportlab.graphics.samples.line_chart'
+128133 INFO: Analyzing hidden import 'reportlab.graphics.samples.linechart_with_markers'
+128152 INFO: Analyzing hidden import 'reportlab.graphics.samples.radar'
+128171 INFO: Analyzing hidden import 'reportlab.graphics.samples.runall'
+128189 INFO: Analyzing hidden import 'reportlab.graphics.samples.scatter'
+128205 INFO: Analyzing hidden import 'reportlab.graphics.samples.scatter_lines'
+128223 INFO: Analyzing hidden import 'reportlab.graphics.samples.scatter_lines_markers'
+128241 INFO: Analyzing hidden import 'reportlab.graphics.samples.simple_pie'
+128256 INFO: Analyzing hidden import 'reportlab.graphics.samples.stacked_bar'
+128275 INFO: Analyzing hidden import 'reportlab.graphics.samples.stacked_column'
+128291 INFO: Analyzing hidden import 'reportlab.graphics.svgpath'
+128343 INFO: Analyzing hidden import 'reportlab.graphics.testdrawings'
+128360 INFO: Analyzing hidden import 'reportlab.graphics.widgets.adjustableArrow'
+128375 INFO: Analyzing hidden import 'reportlab.graphics.widgets.eventcal'
+128398 INFO: Analyzing hidden import 'reportlab.graphics.widgets.table'
+128418 INFO: Analyzing hidden import 'reportlab.lib.codecharts'
+128535 INFO: Analyzing hidden import 'reportlab.lib.extformat'
+128557 INFO: Analyzing hidden import 'reportlab.lib.fontfinder'
+128597 INFO: Analyzing hidden import 'reportlab.lib.pygments2xpre'
+128694 INFO: Analyzing hidden import 'reportlab.lib.testutils'
+128741 INFO: Analyzing hidden import 'reportlab.lib.yaml'
+128761 INFO: Analyzing hidden import 'reportlab.pdfbase._can_cmap_data'
+128769 INFO: Analyzing hidden import 'reportlab.pdfbase.pdfform'
+128822 INFO: Analyzing hidden import 'reportlab.platypus.figures'
+128868 INFO: Analyzing hidden import 'reportlab.platypus.para'
+129060 INFO: Analyzing hidden import 'reportlab.platypus.tableofcontents'
+129118 INFO: Analyzing hidden import 'reportlab.rl_settings'
+129139 INFO: Analyzing hidden import 'yt_dlp.__main__'
+129149 INFO: Analyzing hidden import 'yt_dlp.__pyinstaller'
+129154 INFO: Analyzing hidden import 'yt_dlp.__pyinstaller.hook-yt_dlp'
+129268 INFO: Processing standard module hook 'hook-win32ctypes.core.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+131956 INFO: Analyzing hidden import 'yt_dlp.compat._deprecated'
+131970 INFO: Analyzing hidden import 'yt_dlp.compat._legacy'
+132002 INFO: Analyzing hidden import 'yt_dlp.utils._deprecated'
+132022 INFO: Analyzing hidden import 'yt_dlp.utils._legacy'
+132048 INFO: Analyzing hidden import 'webview.__pyinstaller'
+132054 INFO: Analyzing hidden import 'webview.__pyinstaller.hook-webview'
+132058 INFO: Analyzing hidden import 'webview._version'
+132063 INFO: Analyzing hidden import 'pythonnet._pyinstaller'
+132069 INFO: Analyzing hidden import 'pythonnet._pyinstaller.hook-clr'
+132075 INFO: Processing module hooks (post-graph stage)...
+133723 WARNING: Hidden import "pycparser.lextab" not found!
+133724 WARNING: Hidden import "pycparser.yacctab" not found!
+134170 WARNING: Hidden import "tzdata" not found!
+135350 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+136226 INFO: Performing binary vs. data reclassification (1220 entries)
+137860 INFO: Looking for ctypes DLLs
+138445 INFO: Analyzing run-time hooks ...
+138476 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+138498 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+138511 INFO: Including run-time hook 'pyi_rth_setuptools.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+138518 INFO: Including run-time hook 'pyi_rth_cryptography_openssl.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks'
+138524 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+138681 INFO: Creating base_library.zip...
+138745 INFO: Looking for dynamic libraries
+148169 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\numpy.libs', 'C:\\Users\\nyc85\\creatorguard\\.venv\\Lib\\site-packages\\shapely.libs']
+148169 INFO: Extra DLL search directories (PATH): []
+153117 INFO: Warnings written to C:\Users\nyc85\creatorguard\build\pyinstaller\CopyHunt\warn-CopyHunt.txt
+153922 INFO: Graph cross-reference written to C:\Users\nyc85\creatorguard\build\pyinstaller\CopyHunt\xref-CopyHunt.html
+160589 INFO: checking PYZ
+160589 INFO: Building PYZ because PYZ-00.toc is non existent
+160590 INFO: Building PYZ (ZlibArchive) C:\Users\nyc85\creatorguard\build\pyinstaller\CopyHunt\PYZ-00.pyz
+166307 INFO: Building PYZ (ZlibArchive) C:\Users\nyc85\creatorguard\build\pyinstaller\CopyHunt\PYZ-00.pyz completed successfully.
+166865 INFO: checking PKG
+166866 INFO: Building PKG because PKG-00.toc is non existent
+166866 INFO: Building PKG (CArchive) CopyHunt.pkg
+166996 INFO: Building PKG (CArchive) CopyHunt.pkg completed successfully.
+167005 INFO: Bootloader C:\Users\nyc85\creatorguard\.venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+167005 INFO: checking EXE
+167006 INFO: Building EXE because EXE-00.toc is non existent
+167006 INFO: Building EXE from EXE-00.toc
+167007 INFO: Copying bootloader EXE to C:\Users\nyc85\creatorguard\build\pyinstaller\CopyHunt\CopyHunt.exe
+167173 INFO: Copying icon to EXE
+167263 INFO: Copying 0 resources to EXE
+167264 INFO: Embedding manifest in EXE
+167363 INFO: Appending PKG archive to EXE
+167443 INFO: Fixing EXE headers
+167961 INFO: Building EXE from EXE-00.toc completed successfully.
+168001 INFO: checking COLLECT
+168002 INFO: Building COLLECT because COLLECT-00.toc is non existent
+168003 INFO: Removing dir C:\Users\nyc85\creatorguard\dist\CopyHunt
+Traceback (most recent call last):
+  File "C:\Users\nyc85\creatorguard\.venv\Lib\site-packages\PyInstaller\building\utils.py", line 393, in _make_clean_directory
+    os.remove(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\nyc85\\creatorguard\\dist\\CopyHunt'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\nyc85\creatorguard\.venv\Lib\site-packages\PyInstaller\__main__.py", line 321, in <module>
+    run()
+  File "C:\Users\nyc85\creatorguard\.venv\Lib\site-packages\PyInstaller\__main__.py", line 215, in run
+    run_build(pyi_config, spec_file, **vars(args))
+  File "C:\Users\nyc85\creatorguard\.venv\Lib\site-packages\PyInstaller\__main__.py", line 70, in run_build
+    PyInstaller.building.build_main.main(pyi_config, spec_file, **kwargs)
+  File "C:\Users\nyc85\creatorguard\.venv\Lib\site-packages\PyInstaller\building\build_main.py", line 1275, in main
+    build(specfile, distpath, workpath, clean_build)
+  File "C:\Users\nyc85\creatorguard\.venv\Lib\site-packages\PyInstaller\building\build_main.py", line 1213, in build
+    exec(code, spec_namespace)
+  File "C:\Users\nyc85\creatorguard\build\pyinstaller\CopyHunt.spec", line 59, in <module>
+    coll = COLLECT(
+           ^^^^^^^^
+  File "C:\Users\nyc85\creatorguard\.venv\Lib\site-packages\PyInstaller\building\api.py", line 1150, in __init__
+    self.__postinit__()
+  File "C:\Users\nyc85\creatorguard\.venv\Lib\site-packages\PyInstaller\building\datastruct.py", line 184, in __postinit__
+    self.assemble()
+  File "C:\Users\nyc85\creatorguard\.venv\Lib\site-packages\PyInstaller\building\api.py", line 1162, in assemble
+    _make_clean_directory(self.name)
+  File "C:\Users\nyc85\creatorguard\.venv\Lib\site-packages\PyInstaller\building\utils.py", line 395, in _make_clean_directory
+    _rmtree(path)
+  File "C:\Users\nyc85\creatorguard\.venv\Lib\site-packages\PyInstaller\building\utils.py", line 420, in _rmtree
+    shutil.rmtree(path)
+  File "C:\Users\nyc85\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nyc85\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "C:\Users\nyc85\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 633, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\nyc85\\creatorguard\\dist\\CopyHunt\\CopyHuntHost.exe'
+Traceback (most recent call last):
+  File "C:\Users\nyc85\creatorguard\scripts\build_desktop.py", line 241, in <module>
+    main()
+  File "C:\Users\nyc85\creatorguard\scripts\build_desktop.py", line 226, in main
+    build_pyinstaller()
+  File "C:\Users\nyc85\creatorguard\scripts\build_desktop.py", line 139, in build_pyinstaller
+    run(cmd, cwd=ROOT)
+  File "C:\Users\nyc85\creatorguard\scripts\build_desktop.py", line 24, in run
+    subprocess.run(cmd, cwd=str(cwd) if cwd else None, check=True)
+  File "C:\Users\nyc85\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Users\\nyc85\\creatorguard\\.venv\\Scripts\\python.exe', '-m', 'PyInstaller', '--noconfirm', '--clean', '--windowed', '--name', 'CopyHunt', '--distpath', 'C:\\Users\\nyc85\\creatorguard\\dist', '--workpath', 'C:\\Users\\nyc85\\creatorguard\\build\\pyinstaller', '--specpath', 'C:\\Users\\nyc85\\creatorguard\\build\\pyinstaller', '--add-data', 'C:\\Users\\nyc85\\creatorguard\\apps\\desktop\\dist;frontend_dist', '--collect-data', 'imageio_ffmpeg', '--collect-all', 'yt_dlp', '--collect-submodules', 'backend', '--collect-data', 'backend', '--collect-submodules', 'uvicorn', '--collect-submodules', 'fastapi', '--collect-submodules', 'reportlab', '--collect-data', 'rapidocr_onnxruntime', '--hidden-import', 'rapidocr_onnxruntime', '--hidden-import', 'psutil', '--hidden-import', 'httpx', '--hidden-import', 'onnxruntime', '--collect-all', 'webview', '--collect-all', 'pythonnet', '--collect-all', 'clr_loader', '--hidden-import', 'clr', '--hidden-import', 'bottle', '--hidden-import', 'proxy_tools', '--hidden-import', 'webview.platforms.winforms', '--hidden-import', 'webview.platforms.edgechromium', '--add-data', 'C:\\Users\\nyc85\\creatorguard\\data\\models\\dinov2;models/dinov2', '--add-data', 'C:\\Users\\nyc85\\creatorguard\\data\\models\\ocr;models/ocr', '--add-data', 'C:\\Users\\nyc85\\creatorguard\\data\\models\\vocal;models/vocal', '--icon', 'C:\\Users\\nyc85\\creatorguard\\apps\\desktop\\assets\\CopyHunt.ico', 'C:\\Users\\nyc85\\creatorguard\\backend\\desktop_launcher.py']' returned non-zero exit status 1.
+build_desktop.py failed
+위치 C:\Users\nyc85\creatorguard\scripts\win_build_and_run.ps1:112 문자:28
++ if ($LASTEXITCODE -ne 0) { throw "build_desktop.py failed" }
++                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (build_desktop.py failed:String) [], RuntimeException
+    + FullyQualifiedErrorId : build_desktop.py failed
