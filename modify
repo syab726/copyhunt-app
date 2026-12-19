@@ -1,25 +1,22 @@
-=== [4/5] ONNX AI 모델 3종 확인 (DINOv2 + OCR + Kim_Vocal_2) ===
-All 3 ONNX models ready.
-=== [5/5] CopyHunt Windows 앱 빌드 ===
-[build] $ npm.cmd run build
+[build] $ C:\Program Files\nodejs\npm.cmd run build
+
+> creatorguard-desktop@2.2.99 build
+> tsc && vite build
+
+'tsc'은(는) 내부 또는 외부 명령, 실행할 수 있는 프로그램, 또는
+배치 파일이 아닙니다.
 Traceback (most recent call last):
-  File "C:\Users\nyc85\creatorguard\scripts\build_desktop.py", line 238, in <module>
+  File "C:\Users\nyc85\creatorguard\scripts\build_desktop.py", line 241, in <module>
     main()
-  File "C:\Users\nyc85\creatorguard\scripts\build_desktop.py", line 222, in main
+  File "C:\Users\nyc85\creatorguard\scripts\build_desktop.py", line 225, in main
     build_frontend()
-  File "C:\Users\nyc85\creatorguard\scripts\build_desktop.py", line 29, in build_frontend
+  File "C:\Users\nyc85\creatorguard\scripts\build_desktop.py", line 32, in build_frontend
     run([npm_cmd, "run", "build"], cwd=DESKTOP_DIR)
   File "C:\Users\nyc85\creatorguard\scripts\build_desktop.py", line 24, in run
     subprocess.run(cmd, cwd=str(cwd) if cwd else None, check=True)
-  File "C:\Users\nyc85\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 548, in run
-    with Popen(*popenargs, **kwargs) as process:
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\nyc85\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
-    self._execute_child(args, executable, preexec_fn, close_fds,
-  File "C:\Users\nyc85\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
-    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
-                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [WinError 2] 지정된 파일을 찾을 수 없습니다
+  File "C:\Users\nyc85\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Program Files\\nodejs\\npm.cmd', 'run', 'build']' returned non-zero exit status 1.
 build_desktop.py failed
 위치 C:\Users\nyc85\creatorguard\scripts\win_build_and_run.ps1:105 문자:28
 + if ($LASTEXITCODE -ne 0) { throw "build_desktop.py failed" }
