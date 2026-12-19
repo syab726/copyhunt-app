@@ -1,7 +1,1 @@
-PS C:\Users\nyc85\creatorguard> Get-Content "$env:APPDATA\CopyHunt\copyhunt.log" -Tail 30
-2026-12-19 23:33:06,799 [INFO] copyhunt.launcher: CopyHunt starting (platform=win32, frozen=True, data_dir=C:\Users\nyc85\AppData\Roaming\CopyHunt)
-2026-12-19 23:36:54,857 [INFO] creatorguard.original_manager: Registered channel id=2 (@zzanhanhyung)
-2026-12-19 23:37:04,385 [INFO] creatorguard.original_manager: Registered channel id=3 (@syukaworld)
-2026-12-19 23:37:10,845 [INFO] creatorguard.original_manager: Registered channel id=4 (@YOOXICMAN)
-2026-12-19 23:37:15,735 [INFO] creatorguard.original_manager: Registered channel id=5 (@JBKWAK)
-2026-12-19 23:37:41,636 [INFO] creatorguard.original_manager: Registered channel id=6 (@mimiminu_official)
+.\.venv\Scripts\python.exe -c "import sqlite3, os; c=sqlite3.connect(os.path.expandvars(r'%APPDATA%\CopyHunt\copyhunt.db')); print('channels:', c.execute('SELECT id, display_name, youtube_channel_id FROM channels').fetchall()); print('catalog:', c.execute('SELECT channel_id, COUNT(*) FROM channel_catalog_videos GROUP BY channel_id').fetchall()); print('originals:', c.execute('SELECT id, channel_id, analysis_status, title[:25] FROM originals ORDER BY id DESC LIMIT 10').fetchall())"
