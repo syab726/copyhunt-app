@@ -1,25 +1,11 @@
-[build] $ C:\Program Files\nodejs\npm.cmd run build
+곽튜브 (야외 여행)	Instagram (#1318)	매칭 95.0%	20:21에 먼저 검증돼 원본 대기에 들어갔다가, 20:41에 우즈벡 두바이(下) 학습이 끝나자마자 자동 재매칭으로 즉시 불펌 확정!
+슈카월드 (경제/지식)	TikTok (#1309, #1310)	2/2 매칭 (88%, 85%)	저가항공사들 Part 1, 2 불펌 영상 2건 모두 정확히 검출
+짠한형 (1시간 토크쇼)	YouTube (#1286)	매칭 82% (음성 95.6%)	EP.175 국가대표 성우들 쇼츠 불펌 정확히 검출
+육식맨 (요리)	전체	관련 후보 6/6 정상 수집	학습된 2편(그릴수비드·스코틀랜드 위스키) 외 다른 에피소드 쇼츠들이라 정상적으로 원본 대기 보관
 
-> creatorguard-desktop@2.2.99 build
-> tsc && vite build
 
-'tsc'은(는) 내부 또는 외부 명령, 실행할 수 있는 프로그램, 또는
-배치 파일이 아닙니다.
-Traceback (most recent call last):
-  File "C:\Users\nyc85\creatorguard\scripts\build_desktop.py", line 241, in <module>
-    main()
-  File "C:\Users\nyc85\creatorguard\scripts\build_desktop.py", line 225, in main
-    build_frontend()
-  File "C:\Users\nyc85\creatorguard\scripts\build_desktop.py", line 32, in build_frontend
-    run([npm_cmd, "run", "build"], cwd=DESKTOP_DIR)
-  File "C:\Users\nyc85\creatorguard\scripts\build_desktop.py", line 24, in run
-    subprocess.run(cmd, cwd=str(cwd) if cwd else None, check=True)
-  File "C:\Users\nyc85\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
-    raise CalledProcessError(retcode, process.args,
-subprocess.CalledProcessError: Command '['C:\\Program Files\\nodejs\\npm.cmd', 'run', 'build']' returned non-zero exit status 1.
-build_desktop.py failed
-위치 C:\Users\nyc85\creatorguard\scripts\win_build_and_run.ps1:105 문자:28
-+ if ($LASTEXITCODE -ne 0) { throw "build_desktop.py failed" }
-+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : OperationStopped: (build_desktop.py failed:String) [], RuntimeException
-    + FullyQualifiedErrorId : build_desktop.py failed
+1	게스트 토크쇼·술방	짠한형 신동엽 (@zzanhanhyung)	매 회차 배경은 비슷하지만 출연자 대화가 본체. 쇼츠·틱톡·인스타(#짠한형) 불펌이 최상위권.
+2	경제·지식·1인 토크	슈카월드 (@syukaworld)	차트·자료화면 비중이 크고 1인 설명 음성이 핵심. 화면이 단조로운 지식/팟캐스트 장르 검증.
+3	요리·푸드·클로즈업	육식맨 (@YOOXICMAN)	사람 얼굴보다 음식·조리 화면이 주가 되는 장르. 시각(사물) + 내레이션 결합 검증.
+4	야외 여행·브이로그	곽튜브 (@JBKWAK)	실내 스튜디오가 아닌 야외·흔들리는 카메라·현지 소음 환경 검증.
+5	기획예능·서바이벌·교육	미미미누 (@mimiminu)	토크·서바이벌·인터뷰가 섞여 있고, 10~20대 불펌러들이 BGM·자막을 잔뜩 얹어 틱톡/릴스에 가장 많이 퍼가는 채널 중 하나.
