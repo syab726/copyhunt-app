@@ -1,16 +1,28 @@
-PS C:\Users\nyc85\creatorguard> Get-Content "$env:APPDATA\CopyHunt\copyhunt.log" -Tail 15
-2026-12-20 00:14:59,909 [INFO] creatorguard.media_analyzer.pipeline: Analyzed original id=15: duration=532.4s frames=266 audio_embs=1027 queries=4
-2026-12-20 00:15:23,669 [INFO] creatorguard.original_manager: Lazily registered YouTube original id=16 (vid=WEfJhskBwx0)
-2026-12-20 00:16:45,045 [INFO] creatorguard.media_analyzer.pipeline: Analyzed original id=16: duration=1675.7s frames=300 audio_embs=3072 queries=5
-2026-12-20 00:17:18,912 [INFO] creatorguard.original_manager: Lazily registered YouTube original id=17 (vid=tZZtm5wi1Xo)
-2026-12-20 00:18:38,001 [INFO] creatorguard.media_analyzer.pipeline: Analyzed original id=17: duration=1303.7s frames=300 audio_embs=2544 queries=5
-2026-12-20 00:18:59,396 [INFO] creatorguard.original_manager: Lazily registered YouTube original id=18 (vid=ur8APKhYr8I)
-2026-12-20 00:20:30,636 [INFO] creatorguard.media_analyzer.pipeline: Analyzed original id=18: duration=2526.3s frames=300 audio_embs=4927 queries=4
-2026-12-20 00:20:58,932 [INFO] creatorguard.original_manager: Lazily registered YouTube original id=19 (vid=d8lEI6-cGxI)
-2026-12-20 00:22:36,677 [INFO] creatorguard.media_analyzer.pipeline: Analyzed original id=19: duration=2345.1s frames=300 audio_embs=4558 queries=5
-2026-12-20 00:23:06,540 [INFO] creatorguard.original_manager: Lazily registered YouTube original id=20 (vid=yn0UyOnlFqI)
-2026-12-20 00:24:50,477 [INFO] creatorguard.media_analyzer.pipeline: Analyzed original id=20: duration=4088.3s frames=300 audio_embs=7030 queries=5
-2026-12-20 00:25:15,511 [INFO] creatorguard.original_manager: Lazily registered YouTube original id=21 (vid=YTHqWXMVpzI)
-2026-12-20 00:26:32,444 [INFO] creatorguard.media_analyzer.pipeline: Analyzed original id=21: duration=700.9s frames=300 audio_embs=1367 queries=5
-2026-12-20 00:27:00,688 [INFO] creatorguard.original_manager: Lazily registered YouTube original id=22 (vid=qP4qddEBSBg)
-2026-12-20 00:27:17,784 [WARNING] creatorguard.capture.original_learner: Scheduled original learner halted cleanly on YouTube rate limit (qP4qddEBSBg): YouTube ?꾩떆 痍⑤뱷 ?ㅽ뙣 (qP4qddEBSBg): ERROR: unable to download video data: HTTP Error 403: Forbidden
+=== [5/5] CopyHunt Windows 앱 빌드 ===
+'taskkill.exe' 프로그램을 실행하지 못했습니다. 액세스가 거부되었습니다위치 C:\Users\nyc85\creatorguard\scripts\win_buil
+d_and_run.ps1:111 문자:1
++ taskkill /F /IM CopyHunt.exe 2>$null | Out-Null
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.
+위치 C:\Users\nyc85\creatorguard\scripts\win_build_and_run.ps1:111 문자:1
++ taskkill /F /IM CopyHunt.exe 2>$null | Out-Null
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ResourceUnavailable: (:) [], ApplicationFailedException
+    + FullyQualifiedErrorId : NativeCommandFailed
+
+'taskkill.exe' 프로그램을 실행하지 못했습니다. 액세스가 거부되었습니다위치 C:\Users\nyc85\creatorguard\scripts\win_buil
+d_and_run.ps1:112 문자:1
++ taskkill /F /IM CopyHuntHost.exe 2>$null | Out-Null
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.
+위치 C:\Users\nyc85\creatorguard\scripts\win_build_and_run.ps1:112 문자:1
++ taskkill /F /IM CopyHuntHost.exe 2>$null | Out-Null
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ResourceUnavailable: (:) [], ApplicationFailedException
+    + FullyQualifiedErrorId : NativeCommandFailed
+
+[build] $ C:\Program Files\nodejs\npm.cmd run build
+
+> creatorguard-desktop@2.2.99 build
+> tsc && vite build
+
+vite v6.4.6 building for production...
+✓ 36 modules transformed.
