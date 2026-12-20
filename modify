@@ -1,1 +1,44 @@
-.\.venv\Scripts\python.exe -c "import sqlite3, json, os; c=sqlite3.connect(os.path.expandvars(r'%APPDATA%\CopyHunt\copyhunt.db')); print('=== ORIGINALS ===', c.execute('SELECT analysis_status, COUNT(*) FROM originals GROUP BY analysis_status').fetchall()); print('=== JOBS ===', c.execute('SELECT status, COUNT(*) FROM capture_jobs GROUP BY status').fetchall()); print('=== RECENT 20 JOBS ==='); [print(r[0], r[1], (r[2] or '')[:32], (r[3] or '')[:45]) for r in c.execute('SELECT id, status, target_title, result_summary_json FROM capture_jobs ORDER BY id DESC LIMIT 20')]; print('=== MATCHED LINKS ==='); [print(r[0], r[1], round(r[2] or 0, 2), (r[3] or '')[:30]) for r in c.execute('SELECT l.id, l.review_status, l.similarity_score, c.title FROM original_candidate_links l JOIN candidates c ON c.id=l.candidate_id ORDER BY l.id DESC LIMIT 15')]" ; Write-Host "=== LOG TAIL ===" ; Get-Content "$env:APPDATA\CopyHunt\copyhunt.log" -Tail 15
+PS C:\Users\nyc85\creatorguard> .\.venv\Scripts\python.exe -c "import sqlite3, json, os; c=sqlite3.connect(os.path.expandvars(r'%APPDATA%\CopyHunt\copyhunt.db')); print('=== ORIGINALS ===', c.execute('SELECT analysis_status, COUNT(*) FROM originals GROUP BY analysis_status').fetchall()); print('=== JOBS ===', c.execute('SELECT status, COUNT(*) FROM capture_jobs GROUP BY status').fetchall()); print('=== RECENT 20 JOBS ==='); [print(r[0], r[1], (r[2] or '')[:32], (r[3] or '')[:45]) for r in c.execute('SELECT id, status, target_title, result_summary_json FROM capture_jobs ORDER BY id DESC LIMIT 20')]; print('=== MATCHED LINKS ==='); [print(r[0], r[1], round(r[2] or 0, 2), (r[3] or '')[:30]) for r in c.execute('SELECT l.id, l.review_status, l.similarity_score, c.title FROM original_candidate_links l JOIN candidates c ON c.id=l.candidate_id ORDER BY l.id DESC LIMIT 15')]" ; Write-Host "=== LOG TAIL ===" ; Get-Content "$env:APPDATA\CopyHunt\copyhunt.log" -Tail 15
+=== ORIGINALS === [('COMPLETED', 36), ('FAILED', 1), ('QUEUED', 2)]
+=== JOBS === [('CANCELLED', 78), ('COMPLETED', 121), ('SKIPPED', 5)]
+=== RECENT 20 JOBS ===
+204 COMPLETED 공감능력 없다고 고백. 스윙스 딘딘 매드클라운 create {"role": "CANDIDATE", "original_id": 30, "rev
+203 COMPLETED 소유 생일 파티 갔다가 화장실 앞에 자리 잡은 딘딘이랑 매 {"role": "CANDIDATE", "original_id": 30, "rev
+202 COMPLETED 단기간에 리트 만점 찍은 사람의 시험지를 직접 열어봤습니다 {"role": "CANDIDATE", "original_id": 29, "rev
+201 COMPLETED 현재 리트냥이 상황 #수능 #리트냥이 #미미미누 creat {"role": "CANDIDATE", "original_id": 35, "rev
+200 COMPLETED 확실하게 망한 것 같은 글로벌 조별과제 - Part 1 c {"role": "CANDIDATE", "original_id": 38, "rev
+199 COMPLETED 확실하게 망한 것 같은 글로벌 조별과제 - Part 2 c {"role": "CANDIDATE", "original_id": 38, "rev
+198 COMPLETED 딱 한 시간만 더 잘게 2#코믹숏무비 #깨워줘 create {"role": "CANDIDATE", "original_id": 37, "rev
+197 COMPLETED 딱 한 시간만 더 잘게 1 #코믹숏무비#깨워줘 create {"role": "CANDIDATE", "original_id": 37, "rev
+196 COMPLETED 짠한형 신동엽 이지영 완강 후 바로 찾아온 일타강사 · 2 {}
+195 COMPLETED 신동엽도 백기 든 일타강사 이지영 TOP5 ㅋㅋㅋ #짠한형 {"role": "CANDIDATE", "original_id": 36, "rev
+194 COMPLETED 이게 바로 일타강사 클라쓰?👏 #이지영 #짠한형 #신동엽 {"role": "CANDIDATE", "original_id": 36, "rev
+193 COMPLETED 미미미누 멘탈이 가장 큰 문제예요 현재 롤 실력 공개합니다 {}
+192 COMPLETED 연대 컴공 왔는데 진짜 선생님은 구글 #미미미누 {"role": "CANDIDATE", "original_id": 29, "rev
+191 COMPLETED 멘탈 약하면 재스하면 안되는 이유 #미미미누 #수능 {"role": "CANDIDATE", "original_id": 29, "rev
+190 COMPLETED 슈카월드 확실하게 망한 것 같은 글로벌 조별과제 · 2건  {}
+189 COMPLETED 망한 조별 과제 #와우포에버 {"role": "CANDIDATE", "original_id": 24, "rev
+188 COMPLETED 조별과제 망한 줄 알았는데 동생이 5분 만에 살림 {"role": "CANDIDATE", "original_id": 24, "rev
+187 COMPLETED 너덜트 딱 한 시간만 더 잘게 · 2건 검색 예정 {}
+186 COMPLETED 고양이랑 놀고싶은 찹츄를 천재냥이가 따돌리는 방법 {"role": "CANDIDATE", "original_id": 4, "reve
+185 COMPLETED 과제하다 딱 한 시간만 잘 테니 안 일어나면 때려서라도 깨 {"role": "CANDIDATE", "original_id": 37, "rev
+=== MATCHED LINKS ===
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+sqlite3.OperationalError: no such column: l.similarity_score
+=== LOG TAIL ===
+2026-12-20 18:32:13,443 [INFO] creatorguard.system.resource_manager: ResourceManager PAUSED (?쒖뒪??怨좊???媛먯? (CPU 2% 쨌 RAM 92%) ??PD ?묒뾽 蹂댄샇瑜??꾪빐 遺꾩꽍 ?쇱떆 ?湲? ??yielding 2s for PD workload
+2026-12-20 18:32:15,516 [INFO] creatorguard.system.resource_manager: ResourceManager PAUSED (?쒖뒪??怨좊???媛먯? (CPU 9% 쨌 RAM 92%) ??PD ?묒뾽 蹂댄샇瑜??꾪빐 遺꾩꽍 ?쇱떆 ?湲? ??yielding 2s for PD workload
+2026-12-20 18:32:17,580 [INFO] creatorguard.system.resource_manager: ResourceManager PAUSED (?쒖뒪??怨좊???媛먯? (CPU 3% 쨌 RAM 92%) ??PD ?묒뾽 蹂댄샇瑜??꾪빐 遺꾩꽍 ?쇱떆 ?湲? ??yielding 2s for PD workload
+2026-12-20 18:32:19,655 [INFO] creatorguard.system.resource_manager: ResourceManager PAUSED (?쒖뒪??怨좊???媛먯? (CPU 3% 쨌 RAM 92%) ??PD ?묒뾽 蹂댄샇瑜??꾪빐 遺꾩꽍 ?쇱떆 ?湲? ??yielding 2s for PD workload
+2026-12-20 18:32:28,332 [INFO] creatorguard.system.resource_manager: ResourceManager PAUSED (?쒖뒪??怨좊???媛먯? (CPU 3% 쨌 RAM 92%) ??PD ?묒뾽 蹂댄샇瑜??꾪빐 遺꾩꽍 ?쇱떆 ?湲? ??yielding 2s for PD workload
+2026-12-20 18:32:30,404 [INFO] creatorguard.system.resource_manager: ResourceManager PAUSED (?쒖뒪??怨좊???媛먯? (CPU 0% 쨌 RAM 92%) ??PD ?묒뾽 蹂댄샇瑜??꾪빐 遺꾩꽍 ?쇱떆 ?湲? ??yielding 2s for PD workload
+2026-12-20 18:34:23,747 [INFO] creatorguard.capture.pipeline: Vocal separation fallback improved audio_score=0.963 (matched=True, orig=36)
+2026-12-20 18:34:35,226 [INFO] creatorguard.system.resource_manager: ResourceManager PAUSED (?쒖뒪??怨좊???媛먯? (CPU 0% 쨌 RAM 95%) ??PD ?묒뾽 蹂댄샇瑜??꾪빐 遺꾩꽍 ?쇱떆 ?湲? ??yielding 2s for PD workload
+2026-12-20 18:34:37,318 [INFO] creatorguard.system.resource_manager: ResourceManager PAUSED (?쒖뒪??怨좊???媛먯? (CPU 7% 쨌 RAM 94%) ??PD ?묒뾽 蹂댄샇瑜??꾪빐 遺꾩꽍 ?쇱떆 ?湲? ??yielding 2s for PD workload
+2026-12-20 18:35:34,642 [INFO] creatorguard.system.resource_manager: ResourceManager PAUSED (?쒖뒪??怨좊???媛먯? (CPU 2% 쨌 RAM 91%) ??PD ?묒뾽 蹂댄샇瑜??꾪빐 遺꾩꽍 ?쇱떆 ?湲? ??yielding 2s for PD workload
+2026-12-20 18:37:29,723 [INFO] creatorguard.system.resource_manager: ResourceManager PAUSED (?쒖뒪??怨좊???媛먯? (CPU 2% 쨌 RAM 94%) ??PD ?묒뾽 蹂댄샇瑜??꾪빐 遺꾩꽍 ?쇱떆 ?湲? ??yielding 2s for PD workload
+2026-12-20 18:37:31,807 [INFO] creatorguard.system.resource_manager: ResourceManager PAUSED (?쒖뒪??怨좊???媛먯? (CPU 0% 쨌 RAM 94%) ??PD ?묒뾽 蹂댄샇瑜??꾪빐 遺꾩꽍 ?쇱떆 ?湲? ??yielding 2s for PD workload
+2026-12-20 18:37:33,893 [INFO] creatorguard.system.resource_manager: ResourceManager PAUSED (?쒖뒪??怨좊???媛먯? (CPU 4% 쨌 RAM 94%) ??PD ?묒뾽 蹂댄샇瑜??꾪빐 遺꾩꽍 ?쇱떆 ?湲? ??yielding 2s for PD workload
+2026-12-20 18:37:35,977 [INFO] creatorguard.system.resource_manager: ResourceManager PAUSED (?쒖뒪??怨좊???媛먯? (CPU 5% 쨌 RAM 94%) ??PD ?묒뾽 蹂댄샇瑜??꾪빐 遺꾩꽍 ?쇱떆 ?湲? ??yielding 2s for PD workload
+2026-12-20 18:37:38,075 [INFO] creatorguard.system.resource_manager: ResourceManager PAUSED (?쒖뒪??怨좊???媛먯? (CPU 7% 쨌 RAM 94%) ??PD ?묒뾽 蹂댄샇瑜??꾪빐 遺꾩꽍 ?쇱떆 ?湲? ??yielding 2s for PD workload
