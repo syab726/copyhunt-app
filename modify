@@ -1,43 +1,22 @@
-PS C:\Users\nyc85\creatorguard> .\.venv\Scripts\python.exe -c "import sqlite3, json, os; c=sqlite3.connect(os.path.expandvars(r'%APPDATA%\CopyHunt\copyhunt.db')); print('=== STATUS ===', c.execute('SELECT status, COUNT(*) FROM capture_jobs GROUP BY status').fetchall()); print('=== LAST 15 JOBS ==='); [print(r[0], r[1], r[2][:35], (r[3] or '')[:60]) for r in c.execute('SELECT id, status, target_title, error_message FROM capture_jobs ORDER BY id DESC LIMIT 15')]" ; Write-Host "=== LOG TAIL ===" ; Get-Content "$env:APPDATA\CopyHunt\copyhunt.log" -Tail 25
-=== STATUS === [('CANCELLED', 72), ('COMPLETED', 90), ('SKIPPED', 2)]
-=== LAST 15 JOBS ===
-164 COMPLETED [INSTAGRAM] ig_DOUV5mCiakM
-163 COMPLETED [INSTAGRAM] ig_Df9SOUMOEjc
-162 COMPLETED 하기나 해 12월 7일 공개된 '짠한형 신동엽' EP.174에
-161 COMPLETED 딘딘 스윙스 매드클라운, 자기 곡 가사 까먹은 래퍼 속마음까지
-160 COMPLETED [INSTAGRAM] ig_DZkMpCVkeJ1
-159 COMPLETED [INSTAGRAM] ig_Da42A6bB-L4
-158 COMPLETED 시험 1시간 전에 아무도 없는 고사장에 먼저 가서 한 행동 "더
-157 COMPLETED #미미미누#원래의모습 #관리자님이거추천어때요  created b
-156 COMPLETED [INSTAGRAM] ig_DbCXL-vB8Zm
-155 COMPLETED [INSTAGRAM] ig_C4PCOk7RjOQ
-154 COMPLETED 19년 권력에서 내려간 네타냐후 전 총리 - Part 2 cre
-153 COMPLETED 19년 권력에서 내려간 네타냐후 전 총리 - Part 4 cre
-152 COMPLETED [INSTAGRAM] ig_DhFZgqhSBIu
-151 COMPLETED [INSTAGRAM] ig_CvCmAmisBt0
-150 COMPLETED 기본 액자를 보고 나니 ‘선택 사항’이 다르게 들림ㅋㅋ 너덜트의
-=== LOG TAIL ===
-  File "anyio\_backends\_asyncio.py", line 1124, in run
-  File "fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
-  File "backend\server.py", line 2441, in ingest_capture_frame
-    return capture_manager.ingest_frame_chunk(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "backend\core\capture\session_manager.py", line 663, in ingest_frame_chunk
-    sess = self._conn.execute("SELECT * FROM capture_sessions WHERE id = ?", (session_id,)).fetchone()
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-sqlite3.InterfaceError: bad parameter or other API misuse
-2026-12-20 02:21:44,172 [INFO] creatorguard.media_analyzer.pipeline: Analyzed original id=38: duration=2015.5s frames=300 audio_embs=3731 queries=5
-2026-12-20 02:22:30,214 [INFO] creatorguard.original_manager: Lazily registered YouTube original id=39 (vid=T9g59GafBgU)
-2026-12-20 02:23:47,708 [ERROR] uvicorn.error: Traceback (most recent call last):
-  File "starlette\routing.py", line 668, in lifespan
-  File "fastapi\telemetry\_runtime.py", line 228, in wrapped_receive
-  File "uvicorn\lifespan\on.py", line 137, in receive
-  File "asyncio\queues.py", line 158, in get
-asyncio.exceptions.CancelledError
+=== [5/5] CopyHunt Windows 앱 빌드 ===
+'taskkill.exe' 프로그램을 실행하지 못했습니다. 액세스가 거부되었습니다위치 C:\Users\nyc85\creatorguard\scripts\win_buil
+d_and_run.ps1:111 문자:1
++ taskkill /F /IM CopyHunt.exe 2>$null | Out-Null
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.
+위치 C:\Users\nyc85\creatorguard\scripts\win_build_and_run.ps1:111 문자:1
++ taskkill /F /IM CopyHunt.exe 2>$null | Out-Null
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ResourceUnavailable: (:) [], ApplicationFailedException
+    + FullyQualifiedErrorId : NativeCommandFailed
 
-2026-12-20 02:23:47,708 [ERROR] uvicorn.error: Traceback (most recent call last):
-  File "starlette\routing.py", line 668, in lifespan
-  File "fastapi\telemetry\_runtime.py", line 228, in wrapped_receive
-  File "uvicorn\lifespan\on.py", line 137, in receive
-  File "asyncio\queues.py", line 158, in get
-asyncio.exceptions.CancelledError
+'taskkill.exe' 프로그램을 실행하지 못했습니다. 액세스가 거부되었습니다위치 C:\Users\nyc85\creatorguard\scripts\win_buil
+d_and_run.ps1:112 문자:1
++ taskkill /F /IM CopyHuntHost.exe 2>$null | Out-Null
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.
+위치 C:\Users\nyc85\creatorguard\scripts\win_build_and_run.ps1:112 문자:1
++ taskkill /F /IM CopyHuntHost.exe 2>$null | Out-Null
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ResourceUnavailable: (:) [], ApplicationFailedException
+    + FullyQualifiedErrorId : NativeCommandFailed
+
+[build] $ C:\Program Files\nodejs\npm.cmd run build
