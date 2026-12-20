@@ -1,1 +1,28 @@
-Get-Process CopyHunt -ErrorAction SilentlyContinue | Select-Object Id, CPU, WS ; Write-Host "=== CRASH.LOG ===" ; Get-Content "$env:APPDATA\CopyHunt\crash.log" -Tail 20 -ErrorAction SilentlyContinue ; Write-Host "=== COPYHUNT.LOG ===" ; Get-Content "$env:APPDATA\CopyHunt\copyhunt.log" -Tail 25
+PS C:\Users\nyc85\creatorguard> Get-Process CopyHunt -ErrorAction SilentlyContinue | Select-Object Id, CPU, WS ; Write-Host "=== CRASH.LOG ===" ; Get-Content "$env:APPDATA\CopyHunt\crash.log" -Tail 20 -ErrorAction SilentlyContinue ; Write-Host "=== COPYHUNT.LOG ===" ; Get-Content "$env:APPDATA\CopyHunt\copyhunt.log" -Tail 25
+=== CRASH.LOG ===
+=== COPYHUNT.LOG ===
+2026-12-20 12:40:11,989 [ERROR] uvicorn.error: Exception in ASGI application
+Traceback (most recent call last):
+  File "anyio\streams\memory.py", line 119, in receive
+  File "anyio\streams\memory.py", line 114, in receive_nowait
+anyio.WouldBlock
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "uvicorn\protocols\http\httptools_impl.py", line 437, in run_asgi
+  File "uvicorn\middleware\proxy_headers.py", line 63, in __call__
+  File "fastapi\applications.py", line 1222, in __call__
+  File "starlette\applications.py", line 96, in __call__
+  File "starlette\middleware\errors.py", line 164, in __call__
+  File "fastapi\telemetry\_asgi.py", line 164, in __call__
+  File "fastapi\_body_limit.py", line 80, in __call__
+  File "starlette\middleware\base.py", line 203, in __call__
+  File "backend\server.py", line 3077, in dev_error_reporter_middleware
+    return await call_next(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "starlette\middleware\base.py", line 158, in call_next
+  File "anyio\streams\memory.py", line 131, in receive
+  File "anyio\_backends\_asyncio.py", line 2009, in wait
+  File "asyncio\locks.py", line 212, in wait
+asyncio.exceptions.CancelledError
