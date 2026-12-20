@@ -1,1 +1,23 @@
-CopyHunt 자동 검증 오류: Extension has not been invoked for the current page (see activeTab permission). Chrome pages cannot be captured.
+PS C:\Users\nyc85\creatorguard> git pull origin main; powershell -ExecutionPoilicy Bypass -File .\scripts\win_build_and_run.ps1 - MakeZip
+remote: Enumerating objects: 23, done.
+remote: Counting objects: 100% (23/23), done.
+remote: Compressing objects: 100% (3/3), done.
+remote: Total 12 (delta 9), reused 12 (delta 9), pack-reused 0 (from 0)
+Unpacking objects: 100% (12/12), 972 bytes | 12.00 KiB/s, done.
+From https://github.com/syab726/creatorguard
+ * branch            main       -> FETCH_HEAD
+   2dd3711..444a0e9  main       -> origin/main
+Updating 2dd3711..444a0e9
+Fast-forward
+ apps/desktop/package.json               | 2 +-
+ apps/license-admin/public/download.html | 6 +++---
+ backend/core/updater.py                 | 2 +-
+ backend/server.py                       | 4 ++--
+ 4 files changed, 7 insertions(+), 7 deletions(-)
+-ExecutionPoilicy : '-ExecutionPoilicy' 용어가 cmdlet, 함수, 스크립트 파일 또는 실행할 수 있는 프로그램 이름으로 인식되
+지 않습니다. 이름이 정확한지 확인하고 경로가 포함된 경우 경로가 올바른지 검증한 다음 다시 시도하십시오.
+위치 줄:1 문자:1
++ -ExecutionPoilicy Bypass -File .\scripts\win_build_and_run.ps1 - Make ...
++ ~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (-ExecutionPoilicy:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
