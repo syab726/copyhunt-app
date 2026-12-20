@@ -1,14 +1,4 @@
-빌드 완료! CopyHunt.exe를 실행합니다...
 실시간 로그 확인: Get-Content "$env:APPDATA\CopyHunt\copyhunt.log" -Wait -Tail 50
-PS C:\Users\nyc85\creatorguard> Get-Content "$env:APPDATA\CopyHunt\update.log"
-Get-Content : 'C:\Users\nyc85\AppData\Roaming\CopyHunt\update.log' 경로는 존재하지 않으므로 찾을 수 없습니다.
-위치 줄:1 문자:1
-+ Get-Content "$env:APPDATA\CopyHunt\update.log"
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Users\nyc85\...Hunt\update.log:String) [Get-Content], ItemNotFoundEx
-   ception
-    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand
-
 PS C:\Users\nyc85\creatorguard> Get-Content "$env:APPDATA\CopyHunt\copyhunt.log"
 2026-12-19 23:33:06,799 [INFO] copyhunt.launcher: CopyHunt starting (platform=win32, frozen=True, data_dir=C:\Users\nyc85\AppData\Roaming\CopyHunt)
 2026-12-19 23:36:54,857 [INFO] creatorguard.original_manager: Registered channel id=2 (@zzanhanhyung)
@@ -5222,3 +5212,186 @@ Traceback (most recent call last):
     return FileResponse(str(favicon_path), media_type="image/x-icon")
            ^^^^^^^^^^^^
 NameError: name 'FileResponse' is not defined
+2026-12-20 23:59:26,211 [INFO] copyhunt.launcher: CopyHunt starting (platform=win32, frozen=True, data_dir=C:\Users\nyc85\AppData\Roaming\CopyHunt)
+2026-12-21 00:01:54,153 [INFO] copyhunt.launcher: CopyHunt starting (platform=win32, frozen=True, data_dir=C:\Users\nyc85\AppData\Roaming\CopyHunt)
+2026-12-21 00:01:56,608 [ERROR] uvicorn.error: Exception in ASGI application
+  + Exception Group Traceback (most recent call last):
+  |   File "starlette\_utils.py", line 104, in create_collapsing_task_group
+  |   File "anyio\_backends\_asyncio.py", line 871, in __aexit__
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "uvicorn\protocols\http\httptools_impl.py", line 437, in run_asgi
+    |   File "uvicorn\middleware\proxy_headers.py", line 63, in __call__
+    |   File "fastapi\applications.py", line 1222, in __call__
+    |   File "starlette\applications.py", line 96, in __call__
+    |   File "starlette\middleware\errors.py", line 186, in __call__
+    |   File "starlette\middleware\errors.py", line 164, in __call__
+    |   File "fastapi\telemetry\_asgi.py", line 164, in __call__
+    |   File "fastapi\_body_limit.py", line 80, in __call__
+    |   File "starlette\middleware\base.py", line 203, in __call__
+    |   File "backend\server.py", line 3271, in dev_error_reporter_middleware
+    |   File "starlette\middleware\base.py", line 179, in call_next
+    |   File "starlette\middleware\base.py", line 149, in coro
+    |   File "starlette\middleware\base.py", line 203, in __call__
+    |   File "backend\server.py", line 411, in enforce_license_gate
+    |   File "starlette\middleware\base.py", line 179, in call_next
+    |   File "starlette\middleware\base.py", line 149, in coro
+    |   File "starlette\middleware\cors.py", line 91, in __call__
+    |   File "starlette\middleware\cors.py", line 149, in simple_response
+    |   File "starlette\middleware\exceptions.py", line 63, in __call__
+    |   File "starlette\_exception_handler.py", line 53, in wrapped_app
+    |   File "starlette\_exception_handler.py", line 42, in wrapped_app
+    |   File "fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    |   File "starlette\routing.py", line 683, in __call__
+    |   File "fastapi\routing.py", line 2965, in app
+    |   File "fastapi\routing.py", line 1381, in handle
+    |   File "starlette\routing.py", line 289, in handle
+    |   File "fastapi\routing.py", line 179, in app
+    |   File "starlette\_exception_handler.py", line 53, in wrapped_app
+    |   File "starlette\_exception_handler.py", line 42, in wrapped_app
+    |   File "fastapi\routing.py", line 165, in app
+    |   File "fastapi\routing.py", line 769, in app
+    |   File "fastapi\routing.py", line 390, in run_endpoint_function
+    |   File "starlette\concurrency.py", line 34, in run_in_threadpool
+    |   File "anyio\to_thread.py", line 65, in run_sync
+    |   File "anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    |   File "anyio\_backends\_asyncio.py", line 1124, in run
+    |   File "fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+    |   File "backend\server.py", line 3226, in serve_icon_png
+    | NameError: name 'FileResponse' is not defined
+    +------------------------------------
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "uvicorn\protocols\http\httptools_impl.py", line 437, in run_asgi
+  File "uvicorn\middleware\proxy_headers.py", line 63, in __call__
+  File "fastapi\applications.py", line 1222, in __call__
+  File "starlette\applications.py", line 96, in __call__
+  File "starlette\middleware\errors.py", line 186, in __call__
+  File "starlette\middleware\errors.py", line 164, in __call__
+  File "fastapi\telemetry\_asgi.py", line 164, in __call__
+  File "fastapi\_body_limit.py", line 80, in __call__
+  File "starlette\middleware\base.py", line 203, in __call__
+  File "backend\server.py", line 3271, in dev_error_reporter_middleware
+  File "starlette\middleware\base.py", line 179, in call_next
+  File "starlette\middleware\base.py", line 149, in coro
+  File "starlette\middleware\base.py", line 203, in __call__
+  File "backend\server.py", line 411, in enforce_license_gate
+  File "starlette\middleware\base.py", line 179, in call_next
+  File "starlette\middleware\base.py", line 149, in coro
+  File "starlette\middleware\cors.py", line 91, in __call__
+  File "starlette\middleware\cors.py", line 149, in simple_response
+  File "starlette\middleware\exceptions.py", line 63, in __call__
+  File "starlette\_exception_handler.py", line 53, in wrapped_app
+  File "starlette\_exception_handler.py", line 42, in wrapped_app
+  File "fastapi\middleware\asyncexitstack.py", line 18, in __call__
+  File "starlette\routing.py", line 683, in __call__
+  File "fastapi\routing.py", line 2965, in app
+  File "fastapi\routing.py", line 1381, in handle
+  File "starlette\routing.py", line 289, in handle
+  File "fastapi\routing.py", line 179, in app
+  File "starlette\_exception_handler.py", line 53, in wrapped_app
+  File "starlette\_exception_handler.py", line 42, in wrapped_app
+  File "fastapi\routing.py", line 165, in app
+  File "fastapi\routing.py", line 769, in app
+  File "fastapi\routing.py", line 390, in run_endpoint_function
+  File "starlette\concurrency.py", line 34, in run_in_threadpool
+  File "anyio\to_thread.py", line 65, in run_sync
+  File "anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+  File "anyio\_backends\_asyncio.py", line 1124, in run
+  File "fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+  File "backend\server.py", line 3226, in serve_icon_png
+NameError: name 'FileResponse' is not defined
+2026-12-21 00:01:56,608 [ERROR] uvicorn.error: Exception in ASGI application
+  + Exception Group Traceback (most recent call last):
+  |   File "starlette\_utils.py", line 104, in create_collapsing_task_group
+  |   File "anyio\_backends\_asyncio.py", line 871, in __aexit__
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "uvicorn\protocols\http\httptools_impl.py", line 437, in run_asgi
+    |   File "uvicorn\middleware\proxy_headers.py", line 63, in __call__
+    |   File "fastapi\applications.py", line 1222, in __call__
+    |   File "starlette\applications.py", line 96, in __call__
+    |   File "starlette\middleware\errors.py", line 186, in __call__
+    |   File "starlette\middleware\errors.py", line 164, in __call__
+    |   File "fastapi\telemetry\_asgi.py", line 164, in __call__
+    |   File "fastapi\_body_limit.py", line 80, in __call__
+    |   File "starlette\middleware\base.py", line 203, in __call__
+    |   File "backend\server.py", line 3271, in dev_error_reporter_middleware
+    |   File "starlette\middleware\base.py", line 179, in call_next
+    |   File "starlette\middleware\base.py", line 149, in coro
+    |   File "starlette\middleware\base.py", line 203, in __call__
+    |   File "backend\server.py", line 411, in enforce_license_gate
+    |   File "starlette\middleware\base.py", line 179, in call_next
+    |   File "starlette\middleware\base.py", line 149, in coro
+    |   File "starlette\middleware\cors.py", line 91, in __call__
+    |   File "starlette\middleware\cors.py", line 149, in simple_response
+    |   File "starlette\middleware\exceptions.py", line 63, in __call__
+    |   File "starlette\_exception_handler.py", line 53, in wrapped_app
+    |   File "starlette\_exception_handler.py", line 42, in wrapped_app
+    |   File "fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    |   File "starlette\routing.py", line 683, in __call__
+    |   File "fastapi\routing.py", line 2965, in app
+    |   File "fastapi\routing.py", line 1381, in handle
+    |   File "starlette\routing.py", line 289, in handle
+    |   File "fastapi\routing.py", line 179, in app
+    |   File "starlette\_exception_handler.py", line 53, in wrapped_app
+    |   File "starlette\_exception_handler.py", line 42, in wrapped_app
+    |   File "fastapi\routing.py", line 165, in app
+    |   File "fastapi\routing.py", line 769, in app
+    |   File "fastapi\routing.py", line 390, in run_endpoint_function
+    |   File "starlette\concurrency.py", line 34, in run_in_threadpool
+    |   File "anyio\to_thread.py", line 65, in run_sync
+    |   File "anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    |   File "anyio\_backends\_asyncio.py", line 1124, in run
+    |   File "fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+    |   File "backend\server.py", line 3226, in serve_icon_png
+    | NameError: name 'FileResponse' is not defined
+    +------------------------------------
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "uvicorn\protocols\http\httptools_impl.py", line 437, in run_asgi
+  File "uvicorn\middleware\proxy_headers.py", line 63, in __call__
+  File "fastapi\applications.py", line 1222, in __call__
+  File "starlette\applications.py", line 96, in __call__
+  File "starlette\middleware\errors.py", line 186, in __call__
+  File "starlette\middleware\errors.py", line 164, in __call__
+  File "fastapi\telemetry\_asgi.py", line 164, in __call__
+  File "fastapi\_body_limit.py", line 80, in __call__
+  File "starlette\middleware\base.py", line 203, in __call__
+  File "backend\server.py", line 3271, in dev_error_reporter_middleware
+  File "starlette\middleware\base.py", line 179, in call_next
+  File "starlette\middleware\base.py", line 149, in coro
+  File "starlette\middleware\base.py", line 203, in __call__
+  File "backend\server.py", line 411, in enforce_license_gate
+  File "starlette\middleware\base.py", line 179, in call_next
+  File "starlette\middleware\base.py", line 149, in coro
+  File "starlette\middleware\cors.py", line 91, in __call__
+  File "starlette\middleware\cors.py", line 149, in simple_response
+  File "starlette\middleware\exceptions.py", line 63, in __call__
+  File "starlette\_exception_handler.py", line 53, in wrapped_app
+  File "starlette\_exception_handler.py", line 42, in wrapped_app
+  File "fastapi\middleware\asyncexitstack.py", line 18, in __call__
+  File "starlette\routing.py", line 683, in __call__
+  File "fastapi\routing.py", line 2965, in app
+  File "fastapi\routing.py", line 1381, in handle
+  File "starlette\routing.py", line 289, in handle
+  File "fastapi\routing.py", line 179, in app
+  File "starlette\_exception_handler.py", line 53, in wrapped_app
+  File "starlette\_exception_handler.py", line 42, in wrapped_app
+  File "fastapi\routing.py", line 165, in app
+  File "fastapi\routing.py", line 769, in app
+  File "fastapi\routing.py", line 390, in run_endpoint_function
+  File "starlette\concurrency.py", line 34, in run_in_threadpool
+  File "anyio\to_thread.py", line 65, in run_sync
+  File "anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+  File "anyio\_backends\_asyncio.py", line 1124, in run
+  File "fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+  File "backend\server.py", line 3226, in serve_icon_png
+NameError: name 'FileResponse' is not defined
+PS C:\Users\nyc85\creatorguard>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         
