@@ -1,7 +1,19 @@
-@'
-import sqlite3, json, os
-c = sqlite3.connect(os.path.expandvars(r"%APPDATA%\CopyHunt\copyhunt.db"))
-for r in c.execute("SELECT j.id, o.title, j.target_title, j.target_url, j.result_summary_json FROM capture_jobs j LEFT JOIN originals o ON o.id=j.original_id WHERE j.id BETWEEN 247 AND 250 ORDER BY j.id DESC"):
-    rs = json.loads(r[4] or "{}")
-    print(f"[{r[0]}] 검색원본(A)={str(r[1])[:45]}\n      불펌후보(B)={str(r[2])[:55]}\n      매칭원본={rs.get('original_title') or rs.get('best_original_title')} | segs={rs.get('matched_segments')}")
-'@ | .\.venv\Scripts\python.exe -
+PS C:\Users\nyc85\creatorguard> @'
+>> import sqlite3, json, os
+>> c = sqlite3.connect(os.path.expandvars(r"%APPDATA%\CopyHunt\copyhunt.db"))
+>> for r in c.execute("SELECT j.id, o.title, j.target_title, j.target_url, j.result_summary_json FROM capture_jobs j LEFT JOIN originals o ON o.id=j.original_id WHERE j.id BETWEEN 247 AND 250 ORDER BY j.id DESC"):
+>>     rs = json.loads(r[4] or "{}")
+>>     print(f"[{r[0]}] 검색원본(A)={str(r[1])[:45]}\n      불펌후보(B)={str(r[2])[:55]}\n      매칭원본={rs.get('original_title') or rs.get('best_original_title')} | segs={rs.get('matched_segments')}")
+>> '@ | .\.venv\Scripts\python.exe -
+[250] ????(A)=“제가 과학의 왕입니다” 대치동 정규반 전타임을 마감시켜 버린 수능 통합과학 강사
+      ????(B)=과학의 왕이라던 정석준 미미미누는 왜 이름만 불러?ㅋㅋ #미미미누 #N수의신 #정석준
+      ????=None | segs=[]
+[249] ????(A)=“제가 과학의 왕입니다” 대치동 정규반 전타임을 마감시켜 버린 수능 통합과학 강사
+      ????(B)=생물 전공은 노답이라는 과학 1타 정석준 ㅋㅋㅋ #미미미누 #예능레전드 #예능
+      ????=None | segs=[]
+[248] ????(A)=“제가 과학의 왕입니다” 대치동 정규반 전타임을 마감시켜 버린 수능 통합과학 강사
+      ????(B)=과학 천재 정석준이 생각하는 경쟁이란? #미미미누 #예능레전드 #예능
+      ????=None | segs=[{'orig_start': 384.64, 'orig_end': 398.54, 'cand_start': 1.03, 'cand_end': 15.02, 'speed_ratio': 0.994, 'segment_score': 0.7805, 'inlier_count': 2, 'modality': 'visual', 'fine_aligned': 'audio_2d_snap'}, {'orig_start': 128.65, 'orig_end': 132.66, 'cand_start': 9.73, 'cand_end': 14.34, 'speed_ratio': 0.87, 'segment_score': 0.9103, 'inlier_count': 8, 'modality': 'audio', 'fine_aligned': 'audio_2d_snap'}]
+[247] ????(A)=“제가 과학의 왕입니다” 대치동 정규반 전타임을 마감시켜 버린 수능 통합과학 강사
+      ????(B)=학원 없이 도서관 책만 읽다 대회 동상까지, 수능 통합과학 강사의 첫 성취 #미미미누 #a801E
+      ????=None | segs=[{'orig_start': 1292.84, 'orig_end': 1301.52, 'cand_start': 4.03, 'cand_end': 11.02, 'speed_ratio': 1.242, 'segment_score': 0.8614, 'inlier_count': 2, 'modality': 'visual', 'fine_aligned': 'audio_2d_snap'}]
