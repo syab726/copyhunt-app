@@ -1,5 +1,9 @@
-PS C:\Users\nyc85\creatorguard> .\.venv\Scripts\python.exe -c 'import sqlite3, json, os; c=sqlite3.connect(os.path.expandvars(r"%APPDATA%\CopyHunt\copyhunt.db")); [print(r[0], r[1][:4], (json.loads(r[3] or "{}").get("band") or ("DEF" if json.loads(r[3] or "{}").get("deferred_waiting_original") else "NONE")), "v=%.2f a=%.2f t=%.2f c=%.2f orig=%s"%(json.loads(r[3] or "{}").get("visual_score",0), json.loads(r[3] or "{}").get("audio_score",0), json.loads(r[3] or "{}").get("transcript_score",0), json.loads(r[3] or "{}").get("credit_score",0), json.loads(r[3] or "{}").get("matched_original_id")), "| q=", str(json.loads(r[4] or "{}").get("search_query",""))[:28], "|", str(r[2])[:42]) for r in c.execute("SELECT id, status, target_title, result_summary_json, last_checkpoint_json FROM capture_jobs ORDER BY id DESC LIMIT 18")]'
-  File "<string>", line 1
-    import sqlite3, json, os; c=sqlite3.connect(os.path.expandvars(r%APPDATA%\CopyHunt\copyhunt.db)); [print(r[0], r[1][:4], (json.loads(r[3] or {}).get(band) or (DEF if json.loads(r[3] or {}).get(deferred_waiting_original) else NONE)), v=%.2f
-                                                                              ^
-SyntaxError: unexpected character after line continuation character
+@'
+import sqlite3, json, os
+c = sqlite3.connect(os.path.expandvars(r"%APPDATA%\CopyHunt\copyhunt.db"))
+for r in c.execute("SELECT id, status, target_title, result_summary_json, last_checkpoint_json FROM capture_jobs ORDER BY id DESC LIMIT 18"):
+    rs = json.loads(r[3] or "{}")
+    cp = json.loads(r[4] or "{}")
+    band = rs.get("band") or ("DEF" if rs.get("deferred_waiting_original") else "NONE")
+    print(f"{r[0]} {r[1][:4]} {band:10s} v={rs.get('visual_score',0):.2f} a={rs.get('audio_score',0):.2f} t={rs.get('transcript_score',0):.2f} c={rs.get('credit_score',0):.2f} orig={rs.get('matched_original_id')} | q={str(cp.get('search_query',''))[:28]} | {str(r[2])[:42]}")
+'@ | .\.venv\Scripts\python.exe -
