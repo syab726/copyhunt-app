@@ -1,9 +1,27 @@
-@'
-import sqlite3, json, os
-c = sqlite3.connect(os.path.expandvars(r"%APPDATA%\CopyHunt\copyhunt.db"))
-for r in c.execute("SELECT id, status, target_title, result_summary_json, last_checkpoint_json FROM capture_jobs ORDER BY id DESC LIMIT 18"):
-    rs = json.loads(r[3] or "{}")
-    cp = json.loads(r[4] or "{}")
-    band = rs.get("band") or ("DEF" if rs.get("deferred_waiting_original") else "NONE")
-    print(f"{r[0]} {r[1][:4]} {band:10s} v={rs.get('visual_score',0):.2f} a={rs.get('audio_score',0):.2f} t={rs.get('transcript_score',0):.2f} c={rs.get('credit_score',0):.2f} orig={rs.get('matched_original_id')} | q={str(cp.get('search_query',''))[:28]} | {str(r[2])[:42]}")
-'@ | .\.venv\Scripts\python.exe -
+PS C:\Users\nyc85\creatorguard> @'
+>> import sqlite3, json, os
+>> c = sqlite3.connect(os.path.expandvars(r"%APPDATA%\CopyHunt\copyhunt.db"))
+>> for r in c.execute("SELECT id, status, target_title, result_summary_json, last_checkpoint_json FROM capture_jobs ORDER BY id DESC LIMIT 18"):
+>>     rs = json.loads(r[3] or "{}")
+>>     cp = json.loads(r[4] or "{}")
+>>     band = rs.get("band") or ("DEF" if rs.get("deferred_waiting_original") else "NONE")
+>>     print(f"{r[0]} {r[1][:4]} {band:10s} v={rs.get('visual_score',0):.2f} a={rs.get('audio_score',0):.2f} t={rs.get('transcript_score',0):.2f} c={rs.get('credit_score',0):.2f} orig={rs.get('matched_original_id')} | q={str(cp.get('search_query',''))[:28]} | {str(r[2])[:42]}")
+>> '@ | .\.venv\Scripts\python.exe -
+254 COMP NONE       v=0.80 a=0.97 t=0.00 c=0.82 orig=None | q=짠한형 거미 다이나믹듀오 | 전라도 커플의 싸움법 #거미 #다이나믹듀오 #신동엽 #조정석 #예능
+253 COMP NONE       v=0.82 a=0.98 t=0.00 c=0.82 orig=None | q=짠한형 거미 다이나믹듀오 | 생일 핑계로 다 불렀더니 이름이 '거절'이 된 거미 | 짠한형 거미 다이나믹
+252 COMP NONE       v=0.50 a=0.99 t=0.00 c=0.82 orig=None | q=짠한형 거미 다이나믹듀오 | 거미 다이나믹 듀오 지코 생일파티 댄스 폭로 (짠한형)
+251 COMP DEF        v=0.43 a=0.52 t=0.00 c=0.82 orig=None | q=짠한형 거미 다이나믹듀오 | 거미가 말아주는 이별 4단계. 녹는다 녹아..#거
+250 COMP DEF        v=0.51 a=0.52 t=0.00 c=0.82 orig=None | q=미미미누 제가 과학의 왕입니다 | 과학의 왕이라던 정석준 미미미누는 왜 이름만 불러?ㅋㅋ #미미미누 #N수의신
+249 COMP DEF        v=0.76 a=0.52 t=0.00 c=0.82 orig=None | q=미미미누 제가 과학의 왕입니다 | 생물 전공은 노답이라는 과학 1타 정석준 ㅋㅋㅋ #미미미누 #예능레전드 #예
+248 COMP NONE       v=0.78 a=0.91 t=0.00 c=0.82 orig=None | q=미미미누 제가 과학의 왕입니다 대치동 정규반 전타임 | 과학 천재 정석준이 생각하는 경쟁이란? #미미미누 #예능레전드 #예능
+247 COMP NONE       v=0.86 a=0.52 t=0.00 c=0.82 orig=None | q=미미미누 N수의 신 통합과학 | 학원 없이 도서관 책만 읽다 대회 동상까지, 수능 통합과학 강사의 첫 성취
+246 COMP NONE       v=0.78 a=0.52 t=0.00 c=0.00 orig=None | q=슈카월드 나도 65세까지 다닐 수 있을까 | 슈카월드 사장님 56세, 내 정년은?
+245 COMP NONE       v=0.52 a=0.52 t=0.00 c=0.00 orig=None | q=슈카월드 나도 65세까지 다닐 수 있을까 | 슈카월드 정년 늘리자 생긴 일
+244 COMP NONE       v=0.52 a=0.52 t=0.00 c=0.00 orig=None | q=슈카월드 65세 정년 | 슈카월드 65세 정년 첫 수혜 출생연도
+243 COMP NONE       v=0.52 a=0.52 t=0.00 c=0.00 orig=None | q=슈카월드 생존매수 열풍의 결과 급등한 지역들 | 슈카월드 은마 8억 세일하는 슈카
+242 COMP NONE       v=0.76 a=0.99 t=0.00 c=0.82 orig=None | q=너덜트 술 안 먹었는데 돈 | 늦게 왔으니 술값 못낸다? #너덜트
+241 COMP NONE       v=0.75 a=0.95 t=0.00 c=0.82 orig=None | q=너덜트 술 안 먹었는데 돈 | 술 안 마셨는데 왜 내? 계산 끝나도 안 끝남ㅋㅋ | 너덜트
+240 COMP NONE       v=0.52 a=0.99 t=0.00 c=0.82 orig=None | q=너덜트 술 안 먹었는데 돈 | 술 안마셨는데 술값 내야돼?  #너덜트
+239 COMP NONE       v=0.49 a=0.98 t=0.00 c=0.82 orig=None | q=너덜트 술 안 먹었는데 돈 | 술 안 마셨으니 술값 못 낸다는 친구, 결국 누가 냈을까 ㅋㅋ | 너덜트 나
+238 COMP NONE       v=0.48 a=0.97 t=0.00 c=0.82 orig=None | q=짠한형 신동엽 럭키 알베르토 다니엘 대한외국인들의  | (🚨럭키) 인도 사람이 한국 목욕탕 처음 가보고 기절할 뻔한 이유 #짠한형
+237 COMP NONE       v=0.48 a=0.97 t=0.00 c=0.82 orig=None | q=짠한형 신동엽 럭키 알베르토 다니엘 대한외국인들의  | (🚨알베르토) 외국인 유학생 술자리, 끝까지 버틴 최후의 국가는? #짠한형
