@@ -1,2 +1,1 @@
-Get-Process -Name CopyHunt -ErrorAction SilentlyContinue | Stop-Process -Force
-Remove-Item -Recurse -Force "$env:APPDATA\CopyHunt\patches" -ErrorAction SilentlyContinue
+%LOCALAPPDATA%\CopyHunt\logs
