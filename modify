@@ -24,3 +24,9 @@ $env:COPYHUNT_LICENSE_SERVER_URL="https://copyhunt-license-admin.vercel.app"
 $env:COPYHUNT_LICENSE_PUBLIC_KEY_PEM="-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEADjnRcY2mxoihM6BrK2uig2iXVysZnqgngiwZFvsicOM=\n-----END PUBLIC KEY-----"
 .\.venv\Scripts\python scripts\build_desktop.py
 .\.venv\Scripts\python scripts\build_msix.py
+
+
+git fetch origin
+git reset --hard origin/main
+.\.venv\Scripts\python scripts\build_desktop.py
+.\.venv\Scripts\python scripts\build_msix.py
