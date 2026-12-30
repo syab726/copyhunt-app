@@ -1,1 +1,736 @@
-%LOCALAPPDATA%\CopyHunt\logs
+2026-12-13T14:26:42 | INFO | creatorguard.database | Applied migration 0001 (0001_init.sql)
+2026-12-13T14:26:42 | INFO | creatorguard.database | Applied migration 0002 (0002_ai_cache.sql)
+2026-12-13T14:26:42 | INFO | creatorguard.database | Applied migration 0003 (0003_enable_auto_acr.sql)
+2026-12-13T14:26:42 | INFO | creatorguard.database | Applied migration 0004 (0004_post_detection.sql)
+2026-12-13T14:26:42 | INFO | creatorguard.database | Applied migration 0005 (0005_browser_capture.sql)
+2026-12-13T14:40:48 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-13T14:43:19 | INFO | creatorguard.original_manager | Registered channel id=1 (@NERDULT)
+2026-12-13T14:45:01 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=1 (vid=PLpZqrveDvs)
+2026-12-13T21:20:36 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-13T22:24:38 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-13T22:37:56 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-13T23:54:31 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-13T23:59:59 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-14T00:00:07 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=2 (vid=rlEa--Lh6OY)
+2026-12-14T00:00:22 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 91%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T00:00:24 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 24% · RAM 93%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T00:00:26 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T00:00:28 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 8% · RAM 93%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T00:00:30 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 6% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T00:03:36 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 29% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T00:03:38 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 10% · RAM 96%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T00:03:40 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=2: duration=1105.3s frames=360 audio_embs=2153 queries=5
+2026-12-14T00:03:45 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=3 (vid=t4IF-TulZxE)
+2026-12-14T00:04:02 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=4 (vid=JPaubSOSxeM)
+2026-12-14T00:04:06 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=5 (vid=r4cGuDYn1GY)
+2026-12-14T00:04:09 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=2: duration=1105.3s frames=360 audio_embs=2153 queries=5
+2026-12-14T00:06:39 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=5: duration=250.4s frames=250 audio_embs=482 queries=5
+2026-12-14T00:06:47 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=3: duration=306.2s frames=306 audio_embs=594 queries=5
+2026-12-14T00:07:28 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=6 (vid=SjiizDuxmK0)
+2026-12-14T00:27:10 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-14T00:47:01 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-14T00:49:49 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-14T00:52:50 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=4: duration=297.4s frames=297 audio_embs=572 queries=5
+2026-12-14T01:13:48 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-14T01:14:18 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 91%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T01:14:20 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 8% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T01:14:22 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 8% · RAM 91%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T01:14:24 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 91%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T01:14:26 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 9% · RAM 91%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T01:14:35 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-14T01:14:46 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T01:14:48 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 7% · RAM 93%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T01:14:50 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 11% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T01:14:53 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 7% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T01:14:55 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T01:18:01 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 8% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T01:18:03 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 16% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T01:18:05 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 11% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T01:18:07 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 14% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T01:18:09 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 12% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T01:36:31 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-14T01:40:23 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-14T01:40:32 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=7 (vid=P3vUkNUkTYI)
+2026-12-14T01:59:25 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-14T02:01:18 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-14T02:15:54 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-14T22:32:11 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-14T22:34:32 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-14T22:35:39 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=7: duration=296.5s frames=120 audio_embs=571 queries=5
+2026-12-14T22:35:40 | INFO | creatorguard.capture.pipeline | Reverse On-Demand matched -tLp0rPBNsU -> original #7 (노력할 수 있는 것도 재능이야) score=0.807
+2026-12-14T22:35:40 | INFO | creatorguard.capture.session_manager | Auto-submitted matched candidate -tLp0rPBNsU to MCN hub (ORG-OWNER)
+2026-12-14T22:35:55 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 93%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:35:57 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 11% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:35:59 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:36:01 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:36:03 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:36:15 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 6% · RAM 93%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:36:17 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 6% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:36:19 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 3% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:36:22 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 6% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:36:24 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:36:38 | INFO | creatorguard.capture.session_manager | Auto-submitted matched candidate 4u2CUVvrNDU to MCN hub (ORG-OWNER)
+2026-12-14T22:36:54 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:36:56 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 9% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:36:58 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 3% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:37:00 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:37:03 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:37:13 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 8% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:37:15 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 6% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:37:17 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 7% · RAM 93%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:37:20 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 93%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:37:34 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=8 (vid=jhXYaK8MArc)
+2026-12-14T22:37:40 | INFO | creatorguard.capture.session_manager | Auto-submitted matched candidate gjRTVOdVY9c to MCN hub (ORG-OWNER)
+2026-12-14T22:37:55 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 15% · RAM 97%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:37:58 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 6% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:38:00 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:38:02 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:38:04 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 5% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:38:17 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:38:19 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 8% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:38:21 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 5% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:38:23 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:38:25 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 10% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-14T22:39:25 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=8: duration=491.7s frames=150 audio_embs=951 queries=5
+2026-12-15T00:29:32 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-15T01:25:44 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-16T00:09:10 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-16T00:11:40 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-16T00:16:04 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-16T00:16:19 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=9 (vid=VW7_ug2PkiA)
+2026-12-16T00:16:54 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=9: duration=211.3s frames=106 audio_embs=405 queries=4
+2026-12-16T00:17:18 | INFO | creatorguard.capture.pipeline | Reverse On-Demand matched 82CJp6me4B8 -> original #2 (괴물 신인 너덜트의 모든 것) score=0.912
+2026-12-16T00:18:58 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=1: duration=823.1s frames=150 audio_embs=1599 queries=4
+2026-12-16T00:19:23 | INFO | creatorguard.capture.pipeline | Reverse On-Demand matched 35arGRU_ihY -> original #1 (만나면 지능 낮아짐) score=0.980
+2026-12-16T00:20:12 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=10 (vid=RUoXYlvR9PQ)
+2026-12-16T00:21:02 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=10: duration=650.7s frames=150 audio_embs=1263 queries=4
+2026-12-16T00:24:11 | INFO | creatorguard.capture.pipeline | Reverse On-Demand matched qTguCcu66-w -> original #2 (괴물 신인 너덜트의 모든 것) score=0.911
+2026-12-16T00:37:46 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-16T00:40:22 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-16T00:43:15 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=11 (vid=dIFKFGNpUtE)
+2026-12-16T00:43:37 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=11: duration=59.8s frames=60 audio_embs=115 queries=4
+2026-12-16T00:59:40 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-16T01:01:00 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-16T01:04:49 | INFO | creatorguard.capture.pipeline | Reverse On-Demand matched 35arGRU_ihY -> original #1 (만나면 지능 낮아짐) score=0.961
+2026-12-16T01:06:28 | INFO | creatorguard.capture.pipeline | Reverse On-Demand matched 82CJp6me4B8 -> original #2 (괴물 신인 너덜트의 모든 것) score=0.916
+2026-12-16T01:08:48 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=12 (vid=tqfepMNxh-c)
+2026-12-16T01:09:23 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=12: duration=252.4s frames=120 audio_embs=491 queries=4
+2026-12-16T01:24:45 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-16T01:27:25 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-16T01:29:13 | INFO | creatorguard.capture.pipeline | Reverse On-Demand matched 35arGRU_ihY -> original #1 (만나면 지능 낮아짐) score=0.943
+2026-12-16T01:31:42 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=13 (vid=HaYNqWBaanI)
+2026-12-16T01:32:27 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=13: duration=608.7s frames=150 audio_embs=1187 queries=5
+2026-12-16T01:34:57 | INFO | creatorguard.capture.pipeline | Reverse On-Demand matched GTrbSj76J6s -> original #2 (괴물 신인 너덜트의 모든 것) score=0.914
+2026-12-16T01:37:24 | INFO | creatorguard.capture.pipeline | Reverse On-Demand matched 5iVQS-3H8TY -> original #2 (괴물 신인 너덜트의 모든 것) score=0.902
+2026-12-16T01:46:54 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-16T01:58:05 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-16T02:12:15 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-16T02:12:48 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-16T02:14:59 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=14 (vid=FfbDXobeFa4)
+2026-12-16T02:15:47 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=14: duration=700.8s frames=150 audio_embs=1365 queries=5
+2026-12-16T02:25:22 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-16T02:25:38 | INFO | creatorguard.capture.pipeline | Reverse On-Demand matched 82CJp6me4B8 -> original #2 (괴물 신인 너덜트의 모든 것) score=0.903
+2026-12-16T02:26:16 | INFO | creatorguard.capture.pipeline | Reverse On-Demand matched 35arGRU_ihY -> original #1 (만나면 지능 낮아짐) score=0.966
+2026-12-19T23:33:06 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-19T23:36:54 | INFO | creatorguard.original_manager | Registered channel id=2 (@zzanhanhyung)
+2026-12-19T23:37:04 | INFO | creatorguard.original_manager | Registered channel id=3 (@syukaworld)
+2026-12-19T23:37:10 | INFO | creatorguard.original_manager | Registered channel id=4 (@YOOXICMAN)
+2026-12-19T23:37:15 | INFO | creatorguard.original_manager | Registered channel id=5 (@JBKWAK)
+2026-12-19T23:37:41 | INFO | creatorguard.original_manager | Registered channel id=6 (@mimiminu_official)
+2026-12-19T23:47:20 | INFO | creatorguard.original_manager | Registered channel id=7 (@zzanbro)
+2026-12-20T00:11:15 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-20T00:13:37 | INFO | creatorguard.capture.original_learner | Auto-syncing YouTube catalog for new channel ch=7 (짠한형)
+2026-12-20T00:13:45 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=15 (vid=AxoeJf66vw0)
+2026-12-20T00:14:03 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-20T00:14:59 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=15: duration=532.4s frames=266 audio_embs=1027 queries=4
+2026-12-20T00:15:23 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=16 (vid=WEfJhskBwx0)
+2026-12-20T00:16:45 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=16: duration=1675.7s frames=300 audio_embs=3072 queries=5
+2026-12-20T00:17:18 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=17 (vid=tZZtm5wi1Xo)
+2026-12-20T00:18:38 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=17: duration=1303.7s frames=300 audio_embs=2544 queries=5
+2026-12-20T00:18:59 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=18 (vid=ur8APKhYr8I)
+2026-12-20T00:20:30 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=18: duration=2526.3s frames=300 audio_embs=4927 queries=4
+2026-12-20T00:20:58 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=19 (vid=d8lEI6-cGxI)
+2026-12-20T00:22:36 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=19: duration=2345.1s frames=300 audio_embs=4558 queries=5
+2026-12-20T00:23:06 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=20 (vid=yn0UyOnlFqI)
+2026-12-20T00:24:50 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=20: duration=4088.3s frames=300 audio_embs=7030 queries=5
+2026-12-20T00:25:15 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=21 (vid=YTHqWXMVpzI)
+2026-12-20T00:26:32 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=21: duration=700.9s frames=300 audio_embs=1367 queries=5
+2026-12-20T00:27:00 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=22 (vid=qP4qddEBSBg)
+2026-12-20T00:27:17 | WARNING | creatorguard.capture.original_learner | Scheduled original learner halted cleanly on YouTube rate limit (qP4qddEBSBg): YouTube 임시 취득 실패 (qP4qddEBSBg): ERROR: unable to download video data: HTTP Error 403: Forbidden
+2026-12-20T00:45:21 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-20T00:46:28 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=23 (vid=gzyKacRPut0)
+2026-12-20T00:46:49 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-20T00:47:57 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=23: duration=1656.8s frames=300 audio_embs=3233 queries=5
+2026-12-20T00:48:31 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=24 (vid=9hx55f67KIE)
+2026-12-20T00:49:54 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=24: duration=1789.2s frames=300 audio_embs=3326 queries=5
+2026-12-20T00:50:26 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=25 (vid=ZeS3lORllHI)
+2026-12-20T00:52:12 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=25: duration=5139.7s frames=300 audio_embs=6860 queries=5
+2026-12-20T00:52:38 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=26 (vid=wYjyFw1uQxY)
+2026-12-20T00:54:17 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=26: duration=4406.9s frames=300 audio_embs=7030 queries=5
+2026-12-20T00:54:38 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=27 (vid=5jka6Q4bc3A)
+2026-12-20T00:55:54 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=27: duration=741.9s frames=300 audio_embs=1435 queries=4
+2026-12-20T00:56:22 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=28 (vid=eWecZQo_Hsw)
+2026-12-20T00:57:43 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=28: duration=1602.1s frames=300 audio_embs=2832 queries=5
+2026-12-20T00:58:04 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=29 (vid=Yeg1Dys6bHU)
+2026-12-20T00:59:26 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=29: duration=1978.1s frames=300 audio_embs=3756 queries=5
+2026-12-20T01:00:02 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=30 (vid=kSRjgFD613M)
+2026-12-20T01:02:59 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=30: duration=4490.3s frames=300 audio_embs=7028 queries=5
+2026-12-20T01:09:52 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-20T01:15:46 | INFO | creatorguard.audio_acr.vocal_separator | Loaded ONNX Vocal Separator from Kim_Vocal_2.onnx
+2026-12-20T01:16:49 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 21% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:16:51 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 18% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:16:53 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 15% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:16:55 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 18% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:16:57 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 31% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:19:34 | INFO | creatorguard.capture.pipeline | Vocal separation fallback improved audio_score=0.472 (matched=False, orig=27)
+2026-12-20T01:25:03 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 93%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:25:05 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 5% · RAM 93%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:25:07 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 14% · RAM 93%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:25:10 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 5% · RAM 93%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:25:12 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 6% · RAM 93%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:25:17 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:25:19 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 7% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:25:22 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 6% · RAM 91%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:25:24 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 91%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:26:27 | INFO | creatorguard.capture.local_stt | Local faster-whisper unavailable (falling back to captions/OCR): No module named 'faster_whisper'
+2026-12-20T01:26:44 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 96%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:26:46 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:26:48 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:26:51 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:26:51 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 3% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:26:53 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 3% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:26:53 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:26:55 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 96%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:26:57 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 11% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:26:59 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 96%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:28:17 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:28:19 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 96%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:28:21 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:28:23 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 8% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:28:26 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 7% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:28:29 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 22% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:28:32 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:28:34 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:28:36 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:28:38 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:30:23 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 5% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:30:25 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:30:27 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:32:48 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-20T01:42:44 | INFO | creatorguard.audio_acr.vocal_separator | Loaded ONNX Vocal Separator from Kim_Vocal_2.onnx
+2026-12-20T01:43:34 | INFO | creatorguard.capture.pipeline | Vocal separation fallback improved audio_score=0.520 (matched=False, orig=23)
+2026-12-20T01:47:35 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 8% · RAM 93%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:47:37 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:47:39 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 93%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:47:41 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:47:43 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 11% · RAM 93%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:47:48 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 93%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:47:50 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 3% · RAM 93%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:47:52 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:47:54 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:48:16 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 19% · RAM 97%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:48:18 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 93%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:48:20 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 6% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:48:23 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T01:48:25 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T02:00:09 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=31 (vid=cBAsmx8nnZM)
+2026-12-20T02:01:16 | INFO | creatorguard.capture.pipeline | Vocal separation fallback improved audio_score=0.908 (matched=True, orig=29)
+2026-12-20T02:01:29 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 14% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T02:01:31 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 22% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T02:01:33 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 24% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T02:01:35 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 18% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T02:01:37 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 25% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T02:01:37 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 32% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T02:01:39 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 38% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T02:01:41 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 16% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T02:01:43 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 28% · RAM 91%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T02:01:52 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=31: duration=1142.3s frames=300 audio_embs=2226 queries=5
+2026-12-20T02:02:23 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=32 (vid=8v6IGo-qLr8)
+2026-12-20T02:02:57 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 5% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T02:02:59 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T02:03:01 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T02:03:03 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 3% · RAM 91%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T02:03:05 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 12% · RAM 91%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T02:05:29 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=32: duration=1791.0s frames=300 audio_embs=3456 queries=5
+2026-12-20T02:06:12 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=33 (vid=sfuLdXKBQtA)
+2026-12-20T02:08:28 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=33: duration=4440.8s frames=300 audio_embs=7030 queries=5
+2026-12-20T02:08:58 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=34 (vid=OlgIUsBLyuo)
+2026-12-20T02:09:39 | INFO | creatorguard.capture.pipeline | Vocal separation fallback improved audio_score=0.520 (matched=False, orig=29)
+2026-12-20T02:11:07 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=34: duration=3538.0s frames=300 audio_embs=6890 queries=5
+2026-12-20T02:11:28 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=35 (vid=fH51wk1ya0U)
+2026-12-20T02:13:35 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=35: duration=1455.3s frames=300 audio_embs=2841 queries=5
+2026-12-20T02:14:02 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=36 (vid=gUs71Y-m9h0)
+2026-12-20T02:16:35 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 13% · RAM 100%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T02:16:37 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 100%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T02:16:39 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 55% · RAM 100%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T02:16:41 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 25% · RAM 100%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T02:16:43 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 10% · RAM 100%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T02:16:53 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=36: duration=3497.7s frames=300 audio_embs=6830 queries=5
+2026-12-20T02:17:28 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=37 (vid=K_9bpf9FjxE)
+2026-12-20T02:19:00 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=37: duration=586.7s frames=293 audio_embs=1140 queries=5
+2026-12-20T02:19:35 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=38 (vid=rf4jGjNm0H8)
+2026-12-20T02:21:44 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=38: duration=2015.5s frames=300 audio_embs=3731 queries=5
+2026-12-20T02:22:30 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=39 (vid=T9g59GafBgU)
+2026-12-20T12:11:20 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-20T12:26:54 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-20T12:28:51 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-20T12:29:07 | INFO | creatorguard.capture.local_stt | Local faster-whisper unavailable (falling back to captions/OCR): No module named 'faster_whisper'
+2026-12-20T12:34:34 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 6% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T12:34:36 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 7% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T12:34:38 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T12:34:40 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 6% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T12:34:42 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 9% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T12:34:53 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 5% · RAM 91%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:11:05 | WARNING | creatorguard.server | Recovered interrupted work on startup: {'originals_reset': 2, 'jobs_requeued': 0, 'sessions_stopped': 1, 'queued_remaining': 6}
+2026-12-20T18:11:05 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-20T18:14:07 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-20T18:17:55 | INFO | creatorguard.capture.local_stt | Local faster-whisper unavailable (falling back to captions/OCR): No module named 'faster_whisper'
+2026-12-20T18:18:02 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 8% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:18:04 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:18:06 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:18:09 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:18:11 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:18:17 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 93%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:18:19 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:18:21 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 93%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:18:23 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 93%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:20:52 | WARNING | creatorguard.server | OS sleep/wake detected (gap=21.9s) — safely pausing active work
+2026-12-20T18:21:07 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:21:09 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 7% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:21:11 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 7% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:21:13 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:21:15 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 10% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:29:05 | INFO | creatorguard.audio_acr.vocal_separator | Loaded ONNX Vocal Separator from Kim_Vocal_2.onnx
+2026-12-20T18:30:15 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 8% · RAM 97%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:30:17 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 96%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:30:19 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 96%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:30:21 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 11% · RAM 96%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:30:23 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 11% · RAM 96%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:30:36 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:30:38 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 10% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:30:40 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 12% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:30:42 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 13% · RAM 93%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:32:11 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:32:13 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:32:15 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 9% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:32:17 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 3% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:32:19 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 3% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:32:28 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 3% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:32:30 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 92%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:34:23 | INFO | creatorguard.capture.pipeline | Vocal separation fallback improved audio_score=0.963 (matched=True, orig=36)
+2026-12-20T18:34:35 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:34:37 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 7% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:35:34 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 91%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:37:29 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:37:31 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:37:33 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:37:35 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 5% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T18:37:38 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 7% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T19:48:27 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-20T19:54:41 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-20T19:56:38 | INFO | creatorguard.capture.local_stt | Local faster-whisper (base, int8) loaded successfully
+2026-12-20T20:09:45 | INFO | creatorguard.audio_acr.vocal_separator | Loaded ONNX Vocal Separator from Kim_Vocal_2.onnx
+2026-12-20T20:13:40 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T20:13:42 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 4% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T20:13:44 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T20:15:57 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T20:15:59 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 9% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T20:16:01 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 6% · RAM 96%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T20:16:03 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 8% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T20:16:05 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 2% · RAM 95%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T20:20:21 | INFO | creatorguard.capture.pipeline | Fuzzy Log-Odds Grey-Zone rescue: prob=0.816 (z=1.49, v=0.44, a=0.98, dur=4.6s, cred=0.00) -> 추가 검토
+2026-12-20T21:07:26 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-20T21:27:56 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-20T21:31:14 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-20T21:33:31 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 10% · RAM 96%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T21:33:33 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 18% · RAM 97%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T21:33:35 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 17% · RAM 98%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T21:33:37 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 97%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T21:33:38 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 31% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T21:33:39 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 7% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T21:33:40 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 5% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T21:37:35 | INFO | creatorguard.capture.local_stt | Local faster-whisper (base, int8) loaded successfully
+2026-12-20T21:38:26 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 12% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-20T22:22:45 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-20T22:49:25 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-20T23:15:49 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-20T23:24:21 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-20T23:25:38 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-20T23:27:33 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-20T23:37:43 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-20T23:59:26 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-21T00:01:53 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-21T00:03:40 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-21T00:16:15 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-21T00:22:13 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-21T00:24:02 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-21T00:50:22 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-21T00:54:06 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-21T00:56:01 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-21T01:00:11 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=40 (vid=mSflf48DYEg)
+2026-12-21T01:00:28 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-21T01:02:37 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=40: duration=556.7s frames=278 audio_embs=1077 queries=13
+2026-12-21T01:02:38 | INFO | creatorguard.capture.pipeline | Fuzzy Log-Odds Grey-Zone rescue: prob=0.844 (z=1.69, v=0.00, a=0.94, dur=29.2s, cred=0.82) -> 추가 검토
+2026-12-21T01:02:38 | INFO | creatorguard.capture.original_learner | Deferred candidate job #151 auto-rematched to original #40 (나 술 안 먹었는데 돈 꼭 내야 됨??) score=0.844
+2026-12-21T01:08:05 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=22: duration=2062.8s frames=300 audio_embs=3766 queries=14
+2026-12-21T01:08:21 | INFO | creatorguard.capture.pipeline | Fuzzy Log-Odds Grey-Zone rescue: prob=0.817 (z=1.50, v=0.00, a=0.93, dur=4.1s, cred=0.82) -> 추가 검토
+2026-12-21T01:08:21 | INFO | creatorguard.capture.original_learner | Deferred candidate job #122 auto-rematched to original #22 (AI 안경은 돌파구가 될 수 있을까?) score=0.817
+2026-12-21T01:15:32 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=39: duration=2619.6s frames=300 audio_embs=5115 queries=15
+2026-12-21T01:15:32 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=41 (vid=rE-WSpTuhKU)
+2026-12-21T01:33:37 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=41: duration=3051.4s frames=300 audio_embs=5958 queries=15
+2026-12-21T01:33:38 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=42 (vid=-JSwOBm26mA)
+2026-12-21T01:39:28 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=42: duration=2578.6s frames=300 audio_embs=4929 queries=15
+2026-12-21T01:40:06 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=43 (vid=PzRzy5yJPfQ)
+2026-12-21T01:49:27 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=43: duration=4054.5s frames=300 audio_embs=7030 queries=12
+2026-12-21T01:49:37 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=44 (vid=hhMbphReAOM)
+2026-12-21T01:53:19 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=44: duration=1134.2s frames=300 audio_embs=2203 queries=13
+2026-12-21T01:53:23 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=45 (vid=Q1WH_V74n24)
+2026-12-21T01:58:26 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=45: duration=1863.5s frames=300 audio_embs=3490 queries=9
+2026-12-21T01:58:43 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=46 (vid=scSlNp3vCj4)
+2026-12-21T02:02:21 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=46: duration=1098.8s frames=300 audio_embs=2144 queries=15
+2026-12-21T02:02:21 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=47 (vid=cMoXXop-NQQ)
+2026-12-21T02:05:34 | WARNING | creatorguard.server | Recovered interrupted work on startup: {'originals_reset': 1, 'jobs_requeued': 0, 'sessions_stopped': 0, 'queued_remaining': 0}
+2026-12-21T02:05:34 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-21T02:10:14 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=48 (vid=FvhFRIb-HJU)
+2026-12-21T02:10:27 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-21T02:11:26 | WARNING | creatorguard.capture.transcript_matcher | YouTube rate limit / bot check detected (FvhFRIb-HJU) — entering 15m safe cooldown
+2026-12-21T02:11:26 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=48: duration=1455.6s frames=300 audio_embs=2836 queries=4
+2026-12-21T02:11:31 | INFO | creatorguard.capture.original_learner | Learn step 1/4 (FvhFRIb-HJU): analyze=71.9s rematch=4.5s (checked=7 matched=0 prefetched=False)
+2026-12-21T02:11:31 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=49 (vid=VSQ0z7HI9cs)
+2026-12-21T02:12:57 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=49: duration=1973.4s frames=300 audio_embs=3846 queries=5
+2026-12-21T02:13:06 | INFO | creatorguard.capture.original_learner | Learn step 2/4 (VSQ0z7HI9cs): analyze=86.3s rematch=8.6s (checked=6 matched=0 prefetched=False)
+2026-12-21T02:13:06 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=50 (vid=45y4FdRB4pU)
+2026-12-21T02:14:13 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=50: duration=1770.7s frames=300 audio_embs=3452 queries=5
+2026-12-21T02:14:32 | INFO | creatorguard.capture.original_learner | Learn step 3/4 (45y4FdRB4pU): analyze=67.4s rematch=19.0s (checked=13 matched=0 prefetched=False)
+2026-12-21T02:14:32 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=51 (vid=vprDGu199AE)
+2026-12-21T02:15:55 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=51: duration=3768.1s frames=300 audio_embs=7030 queries=5
+2026-12-21T02:16:05 | INFO | creatorguard.capture.original_learner | Learn step 4/4 (vprDGu199AE): analyze=83.2s rematch=10.3s (checked=4 matched=0 prefetched=False)
+2026-12-21T02:16:20 | INFO | creatorguard.server | Auto-collected 0 candidate jobs after original learning
+2026-12-21T02:20:17 | INFO | creatorguard.capture.pipeline | Fuzzy Log-Odds Grey-Zone rescue: prob=0.817 (z=1.50, v=0.41, a=0.92, dur=34.8s, cred=0.00) -> 추가 검토
+2026-12-21T02:20:20 | INFO | creatorguard.capture.local_stt | Local faster-whisper (base, int8) loaded successfully
+2026-12-21T02:30:05 | INFO | creatorguard.audio_acr.vocal_separator | Loaded ONNX Vocal Separator from Kim_Vocal_2.onnx
+2026-12-21T02:31:57 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-21T02:31:59 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 3% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-21T02:32:01 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 0% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-21T02:32:45 | INFO | creatorguard.capture.pipeline | Fuzzy Log-Odds Grey-Zone rescue: prob=0.811 (z=1.45, v=0.45, a=0.98, dur=4.1s, cred=0.00) -> 추가 검토
+2026-12-21T08:20:55 | WARNING | creatorguard.server | OS sleep/wake detected (gap=2114.8s) — safely pausing active work
+2026-12-21T19:27:37 | WARNING | creatorguard.server | OS sleep/wake detected (gap=39956.0s) — safely pausing active work
+2026-12-21T20:51:29 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-21T20:57:04 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-21T21:01:23 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-21T21:10:50 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-21T21:15:39 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-21T22:02:34 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-21T22:14:38 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-21T22:47:39 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-21T22:48:06 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-21T23:03:56 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-21T23:04:15 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-22T00:21:53 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-22T00:22:41 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=52 (vid=iDZFaWwO_Aw)
+2026-12-22T00:22:52 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-22T00:23:48 | WARNING | creatorguard.capture.transcript_matcher | YouTube rate limit / bot check detected (iDZFaWwO_Aw) — entering 15m safe cooldown
+2026-12-22T00:23:48 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=52: duration=572.0s frames=286 audio_embs=1116 queries=5
+2026-12-22T00:23:51 | INFO | creatorguard.capture.original_learner | Learn step 1/4 (iDZFaWwO_Aw): analyze=66.8s rematch=2.9s (checked=8 matched=0 prefetched=False)
+2026-12-22T00:23:52 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=53 (vid=-2CmSWwXTGY)
+2026-12-22T00:25:07 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=53: duration=2846.8s frames=300 audio_embs=5188 queries=5
+2026-12-22T00:25:33 | INFO | creatorguard.capture.original_learner | Learn step 2/4 (-2CmSWwXTGY): analyze=75.9s rematch=25.6s (checked=6 matched=0 prefetched=False)
+2026-12-22T00:25:33 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=54 (vid=bYNvl0BiqIU)
+2026-12-22T00:26:45 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=54: duration=2355.7s frames=300 audio_embs=4515 queries=5
+2026-12-22T00:27:23 | INFO | creatorguard.capture.original_learner | Learn step 3/4 (bYNvl0BiqIU): analyze=71.5s rematch=38.9s (checked=15 matched=0 prefetched=False)
+2026-12-22T00:27:23 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=55 (vid=xMMsqyh9rrs)
+2026-12-22T00:28:47 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=55: duration=3961.7s frames=300 audio_embs=7030 queries=5
+2026-12-22T00:28:54 | INFO | creatorguard.capture.original_learner | Learn step 4/4 (xMMsqyh9rrs): analyze=84.1s rematch=6.9s (checked=4 matched=0 prefetched=False)
+2026-12-22T00:29:26 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=52 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:29:27 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=48 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:29:31 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=44 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:29:35 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=40 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:29:36 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=37 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:29:37 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=31 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:29:38 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=27 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:29:38 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=23 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:29:39 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=21 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:29:40 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=15 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:29:41 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=14 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:29:42 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=13 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:29:47 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 10/10 unrelated candidates for '하이닉스를 사라고요? 왜요?' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:29:50 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 12/12 unrelated candidates for '하이닉스를 사라고요? 왜요?' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:29:56 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 2/3 unrelated candidates for '사장님이 미쳤어요' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:00 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 12/12 unrelated candidates for '사장님이 미쳤어요' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:04 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 12/12 unrelated candidates for '사장님이 미쳤어요' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:08 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 13/13 unrelated candidates for '를 까먹은 남자 | 하이라이트: 오 you need i' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:11 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 6/6 unrelated candidates for '를 까먹은 남자 | 하이라이트: 오 you need i' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:14 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 11/11 unrelated candidates for '를 까먹은 남자 | 하이라이트: 오 you need i' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:17 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 1/6 unrelated candidates for '나 술 안 먹었는데 돈 꼭 내야 됨?? | 하이라이트:' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:18 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=53 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:19 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=49 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:23 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=45 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:24 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=38 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:25 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=32 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:26 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=28 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:27 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=24 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:30 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=22 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:31 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=16 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:34 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 10/12 unrelated candidates for '가치투자의 대가 워런 버핏 96세로 별세' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:38 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 4/6 unrelated candidates for '가치투자의 대가 워런 버핏 96세로 별세' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:42 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 10/10 unrelated candidates for '가치투자의 대가 워런 버핏 96세로 별세' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:45 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 9/10 unrelated candidates for '가치투자의 대가 워런 버핏 96세로 별세' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:49 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 2/3 unrelated candidates for '가치투자의 대가 워런 버핏 96세로 별세' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:53 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 12/12 unrelated candidates for ''생존매수' 열풍의 결과 급등한 지역들' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:56 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 10/10 unrelated candidates for ''생존매수' 열풍의 결과 급등한 지역들' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:30:59 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 7/7 unrelated candidates for ''생존매수' 열풍의 결과 급등한 지역들' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:02 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 2/3 unrelated candidates for ''생존매수' 열풍의 결과 급등한 지역들' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:05 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 11/11 unrelated candidates for ''생존매수' 열풍의 결과 급등한 지역들' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:11 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 2/2 unrelated candidates for '나도 65세까지 다닐 수 있을까? | 하이라이트: wh' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:14 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 9/9 unrelated candidates for '나도 65세까지 다닐 수 있을까? | 하이라이트: wh' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:17 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 2/5 unrelated candidates for '나도 65세까지 다닐 수 있을까? | 하이라이트: wh' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:18 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=54 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:19 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=50 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:23 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=42 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:24 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=35 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:25 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=29 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:25 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=25 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:26 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=19 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:29 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 9/10 unrelated candidates for '“제가 과학의 왕입니다” 대치동 정규반 전타임을 마감시' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:33 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 11/12 unrelated candidates for '“제가 과학의 왕입니다” 대치동 정규반 전타임을 마감시' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:36 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 12/12 unrelated candidates for '“제가 과학의 왕입니다” 대치동 정규반 전타임을 마감시' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:39 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 11/13 unrelated candidates for '“제가 과학의 왕입니다” 대치동 정규반 전타임을 마감시' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:43 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 7/11 unrelated candidates for '“제가 과학의 왕입니다” 대치동 정규반 전타임을 마감시' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:43 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=55 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:44 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=51 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:52 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=43 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:54 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=36 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:54 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=30 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:55 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=26 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:56 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=20 (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:31:59 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 1/12 unrelated candidates for '거미 다이나믹 듀오 [짠한형 EP.169] 텐션이 고장' (gemini/gemini-3.5-flash-lite)
+2026-12-22T00:36:43 | INFO | creatorguard.capture.local_stt | Local faster-whisper (base, int8) loaded successfully
+2026-12-22T00:40:41 | INFO | creatorguard.audio_acr.vocal_separator | Loaded ONNX Vocal Separator from Kim_Vocal_2.onnx
+2026-12-22T00:53:19 | INFO | creatorguard.capture.pipeline | Fuzzy Log-Odds Grey-Zone rescue: prob=0.972 (z=3.53, v=0.78, a=0.92, dur=14.0s, cred=0.00) -> 높은 기술적 유사성
+2026-12-22T00:53:19 | INFO | creatorguard.capture.pipeline | Fuzzy Log-Odds Grey-Zone rescue: prob=0.990 (z=4.63, v=0.78, a=0.92, dur=14.0s, cred=0.82) -> 높은 기술적 유사성
+2026-12-22T00:53:36 | INFO | creatorguard.capture.pipeline | Fuzzy Log-Odds Grey-Zone rescue: prob=0.921 (z=2.46, v=0.78, a=0.91, dur=14.0s, cred=0.00) -> 높은 기술적 유사성
+2026-12-22T00:53:36 | INFO | creatorguard.capture.pipeline | Fuzzy Log-Odds Grey-Zone rescue: prob=0.972 (z=3.56, v=0.78, a=0.91, dur=14.0s, cred=0.82) -> 높은 기술적 유사성
+2026-12-22T00:55:30 | INFO | creatorguard.capture.pipeline | Vocal separation fallback improved audio_score=0.520 (matched=False, orig=54)
+2026-12-22T00:55:51 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 14% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-22T02:10:02 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=56 (vid=3GUSGbtVNqo)
+2026-12-22T02:11:15 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-22T02:12:20 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=56: duration=1633.7s frames=300 audio_embs=3186 queries=4
+2026-12-22T02:12:22 | INFO | creatorguard.capture.pipeline | Fuzzy Log-Odds Grey-Zone rescue: prob=0.817 (z=1.50, v=0.00, a=0.92, dur=5.1s, cred=0.82) -> 추가 검토
+2026-12-22T02:12:22 | INFO | creatorguard.capture.original_learner | Deferred candidate job #177 auto-rematched to original #56 (직장인의 이중생활) score=0.817
+2026-12-22T02:12:26 | INFO | creatorguard.capture.original_learner | Learn step 1/4 (3GUSGbtVNqo): analyze=137.5s rematch=6.4s (checked=8 matched=1 prefetched=False)
+2026-12-22T02:12:26 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=57 (vid=gu9ISODbmKc)
+2026-12-22T02:13:39 | WARNING | creatorguard.capture.transcript_matcher | YouTube rate limit / bot check detected (gu9ISODbmKc) — entering 15m safe cooldown
+2026-12-22T02:13:39 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=57: duration=1716.1s frames=300 audio_embs=2939 queries=5
+2026-12-22T02:13:53 | INFO | creatorguard.capture.original_learner | Learn step 2/4 (gu9ISODbmKc): analyze=73.3s rematch=13.9s (checked=6 matched=0 prefetched=False)
+2026-12-22T02:13:53 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=58 (vid=3vHrPTjXx04)
+2026-12-22T02:15:07 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=58: duration=2357.8s frames=300 audio_embs=4529 queries=5
+2026-12-22T02:15:46 | INFO | creatorguard.capture.original_learner | Learn step 3/4 (3vHrPTjXx04): analyze=73.9s rematch=39.0s (checked=17 matched=0 prefetched=False)
+2026-12-22T02:15:46 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=59 (vid=nOSYk1M9KBo)
+2026-12-22T02:17:26 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=59: duration=4698.9s frames=300 audio_embs=7030 queries=5
+2026-12-22T02:17:34 | INFO | creatorguard.capture.original_learner | Learn step 4/4 (nOSYk1M9KBo): analyze=99.7s rematch=8.4s (checked=5 matched=0 prefetched=False)
+2026-12-22T02:17:36 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=56 (gemini/gemini-3.5-flash-lite)
+2026-12-22T02:17:39 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 11/11 unrelated candidates for '직장인의 이중생활' (gemini/gemini-3.5-flash-lite)
+2026-12-22T02:17:44 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 12/12 unrelated candidates for '직장인의 이중생활' (gemini/gemini-3.5-flash-lite)
+2026-12-22T02:17:45 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 10/10 unrelated candidates for '하이닉스를 사라고요? 왜요?' (gemini/gemini-3.5-flash-lite)
+2026-12-22T02:17:46 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 12/12 unrelated candidates for '하이닉스를 사라고요? 왜요?' (gemini/gemini-3.5-flash-lite)
+2026-12-22T02:17:47 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 2/3 unrelated candidates for '사장님이 미쳤어요' (gemini/gemini-3.5-flash-lite)
+2026-12-22T02:17:48 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 12/12 unrelated candidates for '사장님이 미쳤어요' (gemini/gemini-3.5-flash-lite)
+2026-12-22T02:17:49 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 12/12 unrelated candidates for '사장님이 미쳤어요' (gemini/gemini-3.5-flash-lite)
+2026-12-22T02:17:50 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 13/13 unrelated candidates for '를 까먹은 남자 | 하이라이트: 오 you need i' (gemini/gemini-3.5-flash-lite)
+2026-12-22T02:17:51 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 6/6 unrelated candidates for '를 까먹은 남자 | 하이라이트: 오 you need i' (gemini/gemini-3.5-flash-lite)
+2026-12-22T02:17:52 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 11/11 unrelated candidates for '를 까먹은 남자 | 하이라이트: 오 you need i' (gemini/gemini-3.5-flash-lite)
+2026-12-22T02:17:53 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 1/6 unrelated candidates for '나 술 안 먹었는데 돈 꼭 내야 됨?? | 하이라이트:' (gemini/gemini-3.5-flash-lite)
+2026-12-22T02:17:56 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 3/7 unrelated candidates for '나 술 안 먹었는데 돈 꼭 내야 됨?? | 하이라이트:' (gemini/gemini-3.5-flash-lite)
+2026-12-22T02:17:59 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 8/10 unrelated candidates for '나 술 안 먹었는데 돈 꼭 내야 됨?? | 하이라이트:' (gemini/gemini-3.5-flash-lite)
+2026-12-22T02:18:07 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 4/8 unrelated candidates for '나 술 안 먹었는데 돈 꼭 내야 됨?? | 하이라이트:' (gemini/gemini-3.5-flash-lite)
+2026-12-22T02:18:11 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 10/12 unrelated candidates for '딱 한 시간만 더 잘게' (gemini/gemini-3.5-flash-lite)
+2026-12-22T02:18:14 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 8/10 unrelated candidates for '딱 한 시간만 더 잘게' (gemini/gemini-3.5-flash-lite)
+2026-12-22T02:18:19 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 9/11 unrelated candidates for '딱 한 시간만 더 잘게' (gemini/gemini-3.5-flash-lite)
+2026-12-22T02:18:22 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 10/12 unrelated candidates for '딱 한 시간만 더 잘게' (gemini/gemini-3.5-flash-lite)
+2026-12-22T02:18:26 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 5/9 unrelated candidates for '들어오자마자 다 가져감' (gemini/gemini-3.5-flash-lite)
+2026-12-22T02:18:26 | INFO | creatorguard.capture.ai_search_assist | AI search assist paused for 10m (DAILY_QUOTA_EXCEEDED); using local rule-based search
+2026-12-22T02:18:36 | INFO | creatorguard.server | Auto-collected 0 candidate jobs after original learning
+2026-12-22T06:20:58 | WARNING | creatorguard.server | OS sleep/wake detected (gap=564.1s) — safely pausing active work
+2026-12-22T23:09:38 | WARNING | creatorguard.server | OS sleep/wake detected (gap=60426.0s) — safely pausing active work
+2026-12-22T23:09:59 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-22T23:25:37 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-22T23:29:44 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-22T23:44:57 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-22T23:51:30 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-22T23:52:21 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-23T00:01:51 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-23T00:06:42 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-23T00:06:51 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-23T00:46:27 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-23T00:47:02 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-23T00:59:44 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-23T01:15:12 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-23T02:00:45 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-23T02:10:10 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=60 (vid=JxSyrsBLVtg)
+2026-12-23T02:10:36 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-23T02:11:28 | WARNING | creatorguard.capture.transcript_matcher | YouTube rate limit / bot check detected (JxSyrsBLVtg) — entering 15m safe cooldown
+2026-12-23T02:11:28 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=60: duration=577.6s frames=289 audio_embs=1114 queries=5
+2026-12-23T02:11:30 | INFO | creatorguard.capture.original_learner | Learn step 1/6 (JxSyrsBLVtg): analyze=78.1s rematch=1.5s (checked=7 matched=0 prefetched=False)
+2026-12-23T02:11:30 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=61 (vid=6aMlCrVpMMQ)
+2026-12-23T02:12:52 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=61: duration=1635.2s frames=300 audio_embs=3068 queries=5
+2026-12-23T02:13:05 | INFO | creatorguard.capture.original_learner | Learn step 2/6 (6aMlCrVpMMQ): analyze=82.2s rematch=12.8s (checked=6 matched=0 prefetched=False)
+2026-12-23T02:13:05 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=62 (vid=u_1meMigiik)
+2026-12-23T02:14:13 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=62: duration=2270.3s frames=300 audio_embs=4433 queries=5
+2026-12-23T02:14:13 | INFO | creatorguard.capture.original_learner | Learn step 3/6 (u_1meMigiik): analyze=68.1s rematch=0.0s (checked=0 matched=0 prefetched=False)
+2026-12-23T02:15:22 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=47: duration=2700.6s frames=300 audio_embs=5273 queries=5
+2026-12-23T02:15:22 | INFO | creatorguard.capture.original_learner | Learn step 4/6 (cMoXXop-NQQ): analyze=68.7s rematch=0.0s (checked=0 matched=0 prefetched=False)
+2026-12-23T02:15:22 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=63 (vid=GbUwitbr-7M)
+2026-12-23T02:16:25 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=63: duration=1341.0s frames=300 audio_embs=2583 queries=5
+2026-12-23T02:16:45 | INFO | creatorguard.capture.original_learner | Learn step 5/6 (GbUwitbr-7M): analyze=63.1s rematch=20.2s (checked=17 matched=0 prefetched=False)
+2026-12-23T02:16:45 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=64 (vid=pXsDb3H-Dps)
+2026-12-23T02:18:03 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=64: duration=4359.3s frames=300 audio_embs=7030 queries=5
+2026-12-23T02:18:10 | INFO | creatorguard.capture.original_learner | Learn step 6/6 (pXsDb3H-Dps): analyze=78.4s rematch=6.6s (checked=5 matched=0 prefetched=False)
+2026-12-23T02:18:11 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=62 (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:18:15 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 4/4 unrelated candidates for '포르투갈 고기빵 특집 : 유럽 음식은 건강할 거란 편견' (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:18:22 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=46 (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:18:31 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=39 (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:18:34 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 12/12 unrelated candidates for '스코틀랜드 육식 탐방기 : 고든램지 선정 '세계에서 가' (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:18:38 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 2/2 unrelated candidates for '스코틀랜드 육식 탐방기 : 고든램지 선정 '세계에서 가' (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:18:41 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 9/9 unrelated candidates for '스코틀랜드 육식 탐방기 : 고든램지 선정 '세계에서 가' (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:18:42 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=33 (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:18:48 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 6/6 unrelated candidates for '스코틀랜드 위스키 증류소 탐방기 : 오직 위스키 한 잔' (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:18:52 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 2/2 unrelated candidates for '스코틀랜드 위스키 증류소 탐방기 : 오직 위스키 한 잔' (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:18:52 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=17 (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:18:55 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 1/1 unrelated candidates for '스테이크 한 장에 40분을 쓸 가치가 있을까? (그릴수' (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:18:58 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 1/1 unrelated candidates for '스테이크 한 장에 40분을 쓸 가치가 있을까? (그릴수' (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:18:59 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=47 (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:19:03 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 10/10 unrelated candidates for '무한으로 밥이 나오는 초특급 런던기차 - 영국(下)' (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:19:07 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 10/11 unrelated candidates for '무한으로 밥이 나오는 초특급 런던기차 - 영국(下)' (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:19:11 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 11/11 unrelated candidates for '무한으로 밥이 나오는 초특급 런던기차 - 영국(下)' (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:19:12 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=34 (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:19:15 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 12/12 unrelated candidates for '모든것이 처음인 우즈벡 형님들의 여행가이드 - 두바이(' (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:19:19 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 10/10 unrelated candidates for '모든것이 처음인 우즈벡 형님들의 여행가이드 - 두바이(' (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:19:22 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 10/10 unrelated candidates for '모든것이 처음인 우즈벡 형님들의 여행가이드 - 두바이(' (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:19:23 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=18 (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:19:26 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 13/13 unrelated candidates for '남자셋이 한겨울에 레이에서 살아남기' (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:19:30 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 13/13 unrelated candidates for '남자셋이 한겨울에 레이에서 살아남기' (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:19:35 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 search queries for original id=41 (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:19:40 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 8/9 unrelated candidates for '세계에서 가장 부유한 도시에서 1년 만에 재회 - 두바' (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:19:42 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 4/5 unrelated candidates for '세계에서 가장 부유한 도시에서 1년 만에 재회 - 두바' (gemini/gemini-3.5-flash-lite)
+2026-12-23T02:19:43 | INFO | creatorguard.server | Auto-collected 0 candidate jobs after original learning
+2026-12-23T19:28:56 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-23T20:19:36 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-23T20:26:53 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-23T20:33:56 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-23T23:12:35 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-24T00:21:30 | INFO | creatorguard.updater | Upgrading stale update URL to latest v2.2.153: https://github.com/syab726/copyhunt-app/releases/download/v2.2.152/CopyHunt-Patch.zip -> https://github.com/syab726/copyhunt-app/releases/download/v2.2.153/CopyHunt-Patch.zip
+2026-12-24T00:21:38 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-24T00:57:59 | INFO | creatorguard.updater | Upgrading stale update URL to latest v2.2.156: https://github.com/syab726/copyhunt-app/releases/download/v2.2.154/CopyHunt-Patch.zip -> https://github.com/syab726/copyhunt-app/releases/download/v2.2.156/CopyHunt-Patch.zip
+2026-12-24T00:58:08 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-24T01:45:01 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-24T02:10:11 | INFO | creatorguard.capture.original_learner | Auto-syncing YouTube catalog/view_counts for ch=1 (너덜트)
+2026-12-24T02:10:17 | INFO | creatorguard.capture.original_learner | Auto-syncing YouTube catalog/view_counts for ch=3 (슈카월드 (슈카))
+2026-12-24T02:11:16 | INFO | creatorguard.capture.original_learner | Auto-syncing YouTube catalog/view_counts for ch=4 (육식맨 YOOXICMAN (육식))
+2026-12-24T02:11:26 | INFO | creatorguard.capture.original_learner | Auto-syncing YouTube catalog/view_counts for ch=5 (곽튜브)
+2026-12-24T02:11:38 | INFO | creatorguard.capture.original_learner | Auto-syncing YouTube catalog/view_counts for ch=6 (미미미누)
+2026-12-24T02:12:08 | INFO | creatorguard.capture.original_learner | Auto-syncing YouTube catalog/view_counts for ch=7 (짠한형 신동엽 (짠한형))
+2026-12-24T02:12:15 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=65 (vid=gS93QGcNuNs)
+2026-12-24T02:12:25 | WARNING | creatorguard.capture.original_learner | Scheduled original learner halted cleanly on YouTube rate limit (gS93QGcNuNs): YouTube 임시 취득 실패 (gS93QGcNuNs): ERROR: [youtube] gS93QGcNuNs: Sign in to confirm you  re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-
+2026-12-24T20:01:15 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-24T20:05:45 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-24T20:24:30 | WARNING | creatorguard.server | OS sleep/wake detected (gap=22.0s) — safely pausing active work
+2026-12-24T20:51:08 | WARNING | creatorguard.server | OS sleep/wake detected (gap=1594.1s) — safely pausing active work
+2026-12-30T09:03:36 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-30T09:04:01 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-30T09:04:13 | WARNING | creatorguard.license.portal_sync | Portal auto-sync skipped/failed (reason=app_startup): 클라우드 백업 오류: 등록되지 않은 PC입니다. 라이선스를 다시 활성화해 주세요.
+2026-12-30T09:19:32 | INFO | creatorguard.server | CreatorGuard Core started (schema_version=5, recovered_jobs=0)
+2026-12-30T09:19:41 | WARNING | creatorguard.license.portal_sync | Portal auto-sync skipped/failed (reason=app_startup): 클라우드 백업 오류: 등록되지 않은 PC입니다. 라이선스를 다시 활성화해 주세요.
+2026-12-30T09:35:35 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-30T09:36:50 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=65: duration=658.8s frames=329 audio_embs=1280 queries=3
+2026-12-30T09:36:51 | INFO | creatorguard.capture.transcript_matcher | On-demand InnerTube subtitle cached 325 entries for gS93QGcNuNs
+2026-12-30T09:36:51 | INFO | creatorguard.capture.original_learner | Learn step 1/5 (gS93QGcNuNs): analyze=97.1s rematch=1.1s (checked=0 matched=0 prefetched=False)
+2026-12-30T09:36:57 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 3-axis search queries for original id=65 (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:37:03 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 13/13 unrelated candidates for 'You Messed With the Wrong Guy ' (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:37:07 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 6/9 unrelated candidates for 'You Messed With the Wrong Guy ' (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:37:07 | INFO | creatorguard.capture.session_manager | YouTube candidate pool saved +2 overflow candidate(s) for orig=65
+2026-12-30T09:37:07 | INFO | creatorguard.server | Interleaved step 1/5 (orig=65): queued 1 candidate(s) (yt=1, tt=0)
+2026-12-30T09:37:13 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=66 (vid=AHBvh11v4-o)
+2026-12-30T09:38:45 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 25% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-30T09:38:47 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 27% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-30T09:38:49 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 24% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-30T09:38:51 | INFO | creatorguard.system.resource_manager | ResourceManager PAUSED (시스템 고부하 감지 (CPU 24% · RAM 94%) — PD 작업 보호를 위해 분석 일시 대기) — yielding 2s for PD workload
+2026-12-30T09:40:09 | INFO | creatorguard.capture.pipeline | Fuzzy Log-Odds Grey-Zone rescue: prob=0.824 (z=1.54, v=0.41, a=0.92, dur=36.9s, cred=0.00) -> 추가 검토
+2026-12-30T09:40:11 | INFO | creatorguard.capture.ai_search_assist | AI Flash visual+content verify for orig=31: same_source=False conf=0.95 est_sec=None (gemini/gemini-3.5-flash)
+2026-12-30T09:40:11 | INFO | creatorguard.capture.pipeline | Gemini Vision VETOED ambiguous match for orig=31 (v=0.41 a=0.92 conf=0.95 reason=원본은 거실 소파 배경 영상('들어오자마자 다 가져감')인 반면, 숏폼은 야외 골목길 흡연 고등학생 관련 에피소드('일 크게 만들지 말고 가시라)
+2026-12-30T09:40:14 | INFO | creatorguard.capture.ai_search_assist | AI Flash visual+content verify for orig=65: same_source=False conf=0.95 est_sec=None (gemini/gemini-3.5-flash)
+2026-12-30T09:40:17 | INFO | creatorguard.capture.ai_search_assist | AI Flash visual+content verify for orig=44: same_source=False conf=0.95 est_sec=None (gemini/gemini-3.5-flash)
+2026-12-30T09:40:23 | WARNING | creatorguard.license.portal_sync | Portal auto-sync skipped/failed (reason=automation_complete): 클라우드 백업 오류: 등록되지 않은 PC입니다. 라이선스를 다시 활성화해 주세요.
+2026-12-30T09:40:33 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=66: duration=1813.6s frames=600 audio_embs=3343 queries=3
+2026-12-30T09:40:34 | INFO | creatorguard.capture.transcript_matcher | On-demand InnerTube subtitle cached 828 entries for AHBvh11v4-o
+2026-12-30T09:40:34 | INFO | creatorguard.capture.original_learner | Learn step 2/5 (AHBvh11v4-o): analyze=200.0s rematch=1.1s (checked=0 matched=0 prefetched=False)
+2026-12-30T09:40:39 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 3-axis search queries for original id=66 (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:40:42 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 8/8 unrelated candidates for '기업이 돈을 번다고 내 주식이 오를 것이라는 순진한 생' (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:40:45 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 1/1 unrelated candidates for '기업이 돈을 번다고 내 주식이 오를 것이라는 순진한 생' (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:40:52 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 3-axis search queries for original id=57 (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:40:55 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 4/4 unrelated candidates for '반토막난 비트코인, 시장이 무서워하는 시나리오는 무엇인' (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:41:00 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 2/2 unrelated candidates for '반토막난 비트코인, 시장이 무서워하는 시나리오는 무엇인' (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:41:02 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 3-axis search queries for original id=28 (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:41:04 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 3/4 unrelated candidates for '19년 권력에서 내려간 네타냐후 전 총리' (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:41:05 | INFO | creatorguard.server | YouTube quota top-up: +1 from already-learned popular orig=28 (leaked_views=0)
+2026-12-30T09:41:05 | INFO | creatorguard.server | Interleaved step 2/5 (orig=66): queued 1 candidate(s) (yt=1, tt=0)
+2026-12-30T09:41:11 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=67 (vid=3MfUUBfosTg)
+2026-12-30T09:41:57 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-30T09:45:02 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=67: duration=1033.7s frames=517 audio_embs=2017 queries=3
+2026-12-30T09:45:04 | INFO | creatorguard.capture.transcript_matcher | On-demand InnerTube subtitle cached 455 entries for 3MfUUBfosTg
+2026-12-30T09:45:04 | INFO | creatorguard.capture.original_learner | Learn step 3/5 (3MfUUBfosTg): analyze=230.5s rematch=1.9s (checked=0 matched=0 prefetched=False)
+2026-12-30T09:45:06 | INFO | creatorguard.capture.ai_search_assist | AI Flash visual+content verify for orig=32: same_source=False conf=0.95 est_sec=None (gemini/gemini-3.5-flash)
+2026-12-30T09:45:06 | INFO | creatorguard.capture.pipeline | Gemini Vision VETOED ambiguous match for orig=32 (v=0.81 a=0.52 conf=0.95 reason=원본은 '머스크가 K-주식시장에서 배워야 하는 것' 관련 주제인 반면, 숏폼은 '네타냐후 바로 손절한 트럼프'에 관한 영상으로 서로 다른 에피소)
+2026-12-30T09:45:08 | INFO | creatorguard.capture.ai_search_assist | AI Flash visual+content verify for orig=28: same_source=True conf=0.95 est_sec=None (gemini/gemini-3.5-flash)
+2026-12-30T09:45:08 | INFO | creatorguard.capture.pipeline | Gemini Vision PRE-DEFERRED RESCUED orig=28 (v=0.79 a=0.52 conf=0.95 reason=원본 슈카월드 방송에서 네타냐후 실각 및 트럼프 관련 발언 내용을 발췌하여 편집한 영상입니다.)
+2026-12-30T09:45:08 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 3-axis search queries for original id=67 (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:45:09 | INFO | creatorguard.capture.transcript_matcher | On-demand InnerTube subtitle cached 698 entries for eWecZQo_Hsw
+2026-12-30T09:45:09 | INFO | creatorguard.capture.pipeline | Stage-2 STT check orig=28: mode=verbal orig_entries=698 cand_entries=0 merged_pcm=983040 sr=16000
+2026-12-30T09:45:11 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 3/3 unrelated candidates for '홈메이드 우설 : 센다이 최고급 우설 한상, 6만원이면' (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:45:12 | INFO | creatorguard.capture.ai_search_assist | Gemini chunked STT transcribed 7 lines across 2 chunk(s) (sample=그래서 이 말을 들은 트럼프가 뭐라 그랬냐? 아주 흡족하신 것 같아요. 제 생각엔 흡족하신)
+2026-12-30T09:45:13 | INFO | creatorguard.capture.pipeline | Stage-2 3-gram locked 4 segment(s) for orig=28 (top=878.6..893.3s <-> cand 0.0..12.3s, sc=0.99)
+2026-12-30T09:45:14 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 7/7 unrelated candidates for '홈메이드 우설 : 센다이 최고급 우설 한상, 6만원이면' (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:45:15 | WARNING | creatorguard.license.portal_sync | Portal auto-sync skipped/failed (reason=automation_complete): 클라우드 백업 오류: 등록되지 않은 PC입니다. 라이선스를 다시 활성화해 주세요.
+2026-12-30T09:45:21 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 3-axis search queries for original id=46 (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:45:24 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 1/1 unrelated candidates for '홈메이드 거대곰탕 : 정말로 뼈만 가지고 두유처럼 뽀얀' (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:45:28 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 3-axis search queries for original id=39 (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:45:31 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 11/11 unrelated candidates for '스코틀랜드 육식 탐방기 : 고든램지 선정 '세계에서 가' (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:45:35 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 2/2 unrelated candidates for '스코틀랜드 육식 탐방기 : 고든램지 선정 '세계에서 가' (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:45:38 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 6/6 unrelated candidates for '스코틀랜드 육식 탐방기 : 고든램지 선정 '세계에서 가' (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:45:42 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 3-axis search queries for original id=62 (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:45:45 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 6/6 unrelated candidates for '포르투갈 고기빵 특집 : 유럽 음식은 건강할 거란 편견' (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:45:50 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 2/2 unrelated candidates for '포르투갈 고기빵 특집 : 유럽 음식은 건강할 거란 편견' (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:45:51 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 3-axis search queries for original id=17 (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:45:54 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 4/4 unrelated candidates for '스테이크 한 장에 40분을 쓸 가치가 있을까? (그릴수' (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:45:58 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 3/3 unrelated candidates for '스테이크 한 장에 40분을 쓸 가치가 있을까? (그릴수' (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:46:00 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 1/1 unrelated candidates for '스테이크 한 장에 40분을 쓸 가치가 있을까? (그릴수' (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:46:01 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 3-axis search queries for original id=33 (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:46:04 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 2/2 unrelated candidates for '스코틀랜드 위스키 증류소 탐방기 : 오직 위스키 한 잔' (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:46:09 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 2/2 unrelated candidates for '스코틀랜드 위스키 증류소 탐방기 : 오직 위스키 한 잔' (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:46:09 | INFO | creatorguard.server | Interleaved step 3/5 (orig=67): queued 0 candidate(s) (yt=1, tt=0)
+2026-12-30T09:46:17 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=68 (vid=MLRVBz-jkY0)
+2026-12-30T09:47:09 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=68: duration=404.4s frames=202 audio_embs=764 queries=3
+2026-12-30T09:47:10 | INFO | creatorguard.capture.transcript_matcher | On-demand InnerTube subtitle cached 208 entries for MLRVBz-jkY0
+2026-12-30T09:47:10 | INFO | creatorguard.capture.original_learner | Learn step 4/5 (MLRVBz-jkY0): analyze=53.1s rematch=0.9s (checked=0 matched=0 prefetched=False)
+2026-12-30T09:47:15 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 3-axis search queries for original id=68 (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:47:19 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 6/7 unrelated candidates for '교육 당국에 2027수능 응시자들을 대상으로 'AI 부' (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:47:19 | INFO | creatorguard.server | Interleaved step 4/5 (orig=68): queued 1 candidate(s) (yt=1, tt=0)
+2026-12-30T09:47:26 | INFO | creatorguard.original_manager | Lazily registered YouTube original id=69 (vid=EVnKzYBtDtU)
+2026-12-30T09:47:54 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-30T09:50:15 | INFO | creatorguard.capture.ai_search_assist | AI Flash visual+content verify for orig=68: same_source=True conf=0.98 est_sec=0 (gemini/gemini-3.5-flash)
+2026-12-30T09:50:15 | INFO | creatorguard.capture.pipeline | Stage-2 STT check orig=68: mode=verbal orig_entries=208 cand_entries=0 merged_pcm=1245184 sr=16000
+2026-12-30T09:50:18 | INFO | creatorguard.capture.ai_search_assist | Gemini chunked STT transcribed 14 lines across 3 chunk(s) (sample=현재 시간 11월 15일 오후 10시 31분입니다.)
+2026-12-30T09:50:18 | INFO | creatorguard.capture.pipeline | Stage-2 3-gram locked 4 segment(s) for orig=68 (top=0.1..12.4s <-> cand 0.0..10.1s, sc=0.91)
+2026-12-30T09:50:24 | WARNING | creatorguard.license.portal_sync | Portal auto-sync skipped/failed (reason=automation_complete): 클라우드 백업 오류: 등록되지 않은 PC입니다. 라이선스를 다시 활성화해 주세요.
+2026-12-30T09:51:10 | INFO | creatorguard.media_analyzer.pipeline | Analyzed original id=69: duration=4549.1s frames=600 audio_embs=7030 queries=3
+2026-12-30T09:51:12 | INFO | creatorguard.capture.transcript_matcher | On-demand InnerTube subtitle cached 1984 entries for EVnKzYBtDtU
+2026-12-30T09:51:12 | INFO | creatorguard.capture.original_learner | Learn step 5/5 (EVnKzYBtDtU): analyze=224.4s rematch=1.3s (checked=0 matched=0 prefetched=False)
+2026-12-30T09:51:17 | INFO | creatorguard.capture.ai_search_assist | AI generated & cached 4 3-axis search queries for original id=69 (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:51:20 | INFO | creatorguard.capture.ai_search_assist | AI pre-filter dropped 3/10 unrelated candidates for '[ENG SUB] 개콘 22기 총집합 [짠한형 EP.1' (gemini/gemini-3.5-flash-lite)
+2026-12-30T09:51:20 | INFO | creatorguard.capture.session_manager | YouTube candidate pool saved +6 overflow candidate(s) for orig=69
+2026-12-30T09:51:20 | INFO | creatorguard.server | Interleaved step 5/5 (orig=69): queued 1 candidate(s) (yt=1, tt=0)
+2026-12-30T09:51:20 | INFO | creatorguard.server | Interleaved auto-collect completed: 4 total candidate jobs queued across 5 original(s)
+2026-12-30T09:51:57 | INFO | creatorguard.media_analyzer.dinov2 | Loaded DINOv2-small quantized ONNX model from model_quantized.onnx
+2026-12-30T09:52:58 | INFO | creatorguard.capture.pipeline | Stage-2 STT check orig=69: mode=verbal orig_entries=1984 cand_entries=0 merged_pcm=1245184 sr=16000
+2026-12-30T09:53:02 | INFO | creatorguard.capture.ai_search_assist | Gemini chunked STT transcribed 14 lines across 3 chunk(s) (sample=냉장고에다 일단 넣어. 냉장고, 냉장고. 냉장고, 냉장고. 내가, 내가 넣겠습니다. 야.)
+2026-12-30T09:53:03 | INFO | creatorguard.capture.pipeline | Stage-2 3-gram locked 3 segment(s) for orig=69 (top=734.9..745.2s <-> cand 0.0..11.2s, sc=0.51)
+2026-12-30T09:53:05 | WARNING | creatorguard.license.portal_sync | Portal auto-sync skipped/failed (reason=automation_complete): 클라우드 백업 오류: 등록되지 않은 PC입니다. 라이선스를 다시 활성화해 주세요.
