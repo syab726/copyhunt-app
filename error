@@ -782,3 +782,7 @@ Adding imports: ['yt_dlp.compat._legacy', 'yt_dlp.compat._deprecated', 'yt_dlp.u
 [sign] Windows 정식 서명 환경변수(WIN_SIGN_PFX / WIN_SIGN_SHA1) 미설정 → 미서명 빌드로 진행합니다.
 
 [build] Windows ZIP ready: C:\Users\nyc85\creatorguard\dist\CopyHunt-Windows-x64.zip (287.7 MB)
+
+
+PS C:\Users\nyc85\creatorguard> .\.venv\Scripts\python scripts\build_msi
+C:\Users\nyc85\AppData\Local\Programs\Python\Python312\python.exe: can't open file 'C:\\Users\\nyc85\\creatorguard\\scripts\\build_msi': [Errno 2] No such file or directory
