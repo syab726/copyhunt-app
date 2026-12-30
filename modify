@@ -30,3 +30,9 @@ git fetch origin
 git reset --hard origin/main
 .\.venv\Scripts\python scripts\build_desktop.py
 .\.venv\Scripts\python scripts\build_msix.py
+
+\
+
+
+
+https://partner.microsoft.com/en-us/dashboard/products/9PDKSQQQCHF1/overview
